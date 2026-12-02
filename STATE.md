@@ -15,8 +15,17 @@ Two Senior FE listings (NMS UI; Platform & Asset Mgmt), detail in `career/CAREER
 1. Resume v1.07 for both: drafts in `career/private/2026-12-02-ninjaone-resume.md`; he edits in
    Drive. Open: the Snyk bullet (what he actually did). Not on paper, prep instead: polling/stale
    data, a11y, i18n, Java, Playwright POM refresher.
-2. Then re-plan around the interview: why-IC for the VP round first (it failed there last time);
-   then async/stale data, React Query, Playwright POM, design-system components, a11y.
+2. Prep plan (first loop: `career/private/2025-12-ninjaone-first-loop.md`; it was recruiter
+   basics, manager live coding, a 60-min debug of a broken React Query devices app with 2 devs,
+   then the VP round he failed):
+   a. VP round first: why-move rewritten as pull toward NinjaOne (no "company not doing well");
+      3 STAR stories with results (incident/mistake, unmotivated teammate, a technical decision);
+      Director-title line. He says them out loud, I grade.
+   b. Screen basics cold: merge vs rebase (failed last time), render/reconcile/commit (not
+      "copy of the DOM"), == vs ===, useMemo vs React.memo, keys.
+   c. Timed debug exercise: broken React Query list + filter + edit modal app, 60 min; then
+      NMS angles: polling/refetchInterval, stale data, long-running jobs.
+   d. Refreshers: Playwright POM, Storybook stories/controls, a11y basics (Platform).
 Carried: hook drill #2 cold; exercise 0012; S2+S3 retest (below) may slip for this.
 
 ## Then: cold S2 + S3 retest ~12-02, then S4
