@@ -1,6 +1,6 @@
 # State
 
-_Updated 2026-11-28. Plan re-set 2026-09-24 ([LR-0012](learning-records/0012-reweight-to-what-screens-grade.md));
+_Updated 2026-12-02. Plan re-set 2026-09-24 ([LR-0012](learning-records/0012-reweight-to-what-screens-grade.md));
 decisions in `MISSION.md` and `career/CAREER.md`. Scores and closed items: `HISTORY.md`._
 
 ## Closed loops
@@ -9,13 +9,15 @@ GR: offer at Senior (10-26). **Never raise that interview or ask about it** (his
 rejected after the HM screen (11-24); his MCP answer is the likely cause, fixed by the project deep
 dive (queue 4, pulled forward). Detail in `HISTORY.md`.
 
-## Next session (Sun 11-29, a career day)
+## Now: NinjaOne re-referral (12-02), top priority
 
-1. Warm-up, 5 min cold: hook drill #2 from the stub (due 11-29, see carry-over). Ask who calls a returned fn.
-2. Project deep dive, pulled forward (skill `career-session`): he says the MCP chatbot 60 s version back
-   cold (corrected text in `career/private/2026-11-23-geomagical-debrief.md`), grade it, then the rest
-   of his recent work at that depth. It's his interview story, not a lesson on VEERUM's code.
-3. Unscheduled: exercise 0012 room planner (45 min pairing rep), next weekday slot before 12-02.
+Two Senior FE listings (NMS UI; Platform & Asset Mgmt), detail in `career/CAREER.md`. Order:
+1. Resume v1.07 for both: he edits in Drive from the 10 points given 12-02. Still open: which
+   "if true" items are real (polling/job-status UI on the tagging pipeline, observability, POM,
+   CI, a11y/i18n, offshore teammates, charting lib, Claude Code bullet). Draft wording once he answers.
+2. Then re-plan around the interview: why-IC for the VP round first (it failed there last time);
+   then async/stale data, React Query, Playwright POM, design-system components, a11y.
+Carried: hook drill #2 cold; exercise 0012; S2+S3 retest (below) may slip for this.
 
 ## Then: cold S2 + S3 retest ~12-02, then S4
 
