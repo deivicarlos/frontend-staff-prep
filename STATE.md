@@ -12,9 +12,9 @@ dive (queue 4, pulled forward). Detail in `HISTORY.md`.
 ## Now: NinjaOne re-referral (12-02), top priority
 
 Two Senior FE listings (NMS UI; Platform & Asset Mgmt), detail in `career/CAREER.md`. Order:
-1. Resume v1.07 for both: he edits in Drive from the 10 points given 12-02. Still open: which
-   "if true" items are real (polling/job-status UI on the tagging pipeline, observability, POM,
-   CI, a11y/i18n, offshore teammates, charting lib, Claude Code bullet). Draft wording once he answers.
+1. Resume v1.07 for both: drafts in `career/private/2026-12-02-ninjaone-resume.md`; he edits in
+   Drive. Open: the Snyk bullet (what he actually did). Not on paper, prep instead: polling/stale
+   data, a11y, i18n, Java, Playwright POM refresher.
 2. Then re-plan around the interview: why-IC for the VP round first (it failed there last time);
    then async/stale data, React Query, Playwright POM, design-system components, a11y.
 Carried: hook drill #2 cold; exercise 0012; S2+S3 retest (below) may slip for this.
