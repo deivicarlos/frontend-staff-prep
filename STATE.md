@@ -21,6 +21,7 @@ Two Senior FE listings (NMS UI; Platform & Asset Mgmt), detail in `career/CAREER
    a. VP round first. Why-move: his 12-02 draft (7 yrs, goals met, friend, keep coding) plus real
       reasons made sayable (scale, careful releases, stability; never money). Stories: he won't
       invent (right); mine real adjacent ones with specific prompts, use "closest I've had".
+      Raw stories + gaps: `career/private/2026-12-02-ninjaone-stories.md`.
       Director-title line. MCP 60 s answer cold (Geomagical debrief has the corrected text).
    b. Screen basics cold: merge vs rebase, render/reconcile/commit, == coercion detail, useMemo vs
       React.memo, keys.
