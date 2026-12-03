@@ -40,6 +40,10 @@ The resume (DEV v1.06 plus the new title line) is the source of truth. LinkedIn 
 match it point by point. Only flag hard contradictions (title, a number), once, and don't
 re-raise declined suggestions.
 
+Resume verbs (agreed 12-02): "Built" for work he coded or designed the core of, alone or in a
+team; "Designed and led" / "Led" when others wrote most of the code; never "Built" for work he
+had no hand in. He wants outcomes and plain words a non-industry frontend manager understands.
+
 ## Status
 
 | Item | State |
@@ -51,4 +55,4 @@ re-raise declined suggestions.
 | Staff stories (2–3) | Partly 2026-10-06: written screen answers for a recruiter's Staff React role (`career/private/2026-10-06-staff-react-screen.md`, his final wording). Usable stories: TS migration + 6s→<3s TTI; maintenance-planner library on shadcn + Storybook/Vitest/Playwright; release delayed for Snyk highs (Q3, no result line yet); BFF auth walkthrough; build-vs-buy (licensed panorama processing); two promotions. He dropped the Jira-adoption story. Weak: "beyond the team" evidence |
 | Global Relay Staff React | Round 2 done 10-23. Leveled mid/high **Senior**; range CAD 160–165k + 4% (via recruiter, before the next round). Remote confirmed. He declined at that range. Recommended 10-28: counter 185k base, walk below 180k (his floor). He replied with no number ("must be a noticeable improvement"). If asked: 185k; below 180k declines. Private notes: `private/2026-10-16-global-relay-debrief.md` |
 | Geomagical Labs, Frontend Engineering Lead (IKEA Kreativ) | Cover letter 2026-11-07. **First interview Mon 2026-11-23**, prep from 11-19. Band CAD 170–215k, remote Canada. Gaps vs posting: consumer scale, GCP, e-commerce; prep answers before a screen |
-| NinjaOne re-referral (2026-12-02) | Two Senior FE listings: NMS UI (FedRAMP clause: US citizen/LPR; friend checking with the manager) and Platform & Asset Mgmt (design system, React Query, a11y/i18n, Java backend). One tailored resume (v1.07) for both; 10 change points given in chat 12-02, he edits in Drive. Friend forwards it to both managers. Last NinjaOne loop failed at the VP round (thin why-IC). **12-02, his call:** resume and LinkedIn say "Lead Software Engineer" with no official-title disclosure (flagged once; don't re-raise). Prep a one-line answer for when Director comes up. Storybook: real but ~3 yrs ago, ~1 yr, then dropped; claim only that |
+| NinjaOne re-referral (2026-12-02) | Two Senior FE listings: NMS UI (FedRAMP clause: US citizen/LPR; friend checking with the manager) and Platform & Asset Mgmt (design system, React Query, a11y/i18n, Java backend). Resume v1.07 final 12-02 (`private/[2026v1.07] - NinjaOne - DEV.md`), sent via his friend. Friend forwards it to both managers. Last NinjaOne loop failed at the VP round (thin why-IC). **12-02, his call:** resume and LinkedIn say "Lead Software Engineer" with no official-title disclosure (flagged once; don't re-raise). Prep a one-line answer for when Director comes up. Storybook: real but ~3 yrs ago, ~1 yr, then dropped; claim only that |

@@ -286,3 +286,59 @@ Detail in `HISTORY.md` → "Geomagical loop closed". Likely factor (unconfirmed)
 his own MCP chatbot's architecture to an HM hiring an architecture owner. Corrected 60 s version is in
 the debrief; it becomes the project deep dive (queue item 4), pulled forward. Exercise 0012 room
 planner (45 min pairing rep, built 11-23) stays as a generic round-2 rep for the next loop.
+
+## Parked 2026-12-02 for NinjaOne prep (moved from STATE)
+
+### Closed loops (as of 11-28)
+
+GR: offer at Senior (10-26). **Never raise that interview or ask about it** (his rule). Geomagical:
+rejected after the HM screen (11-24); his MCP answer is the likely cause, fixed by the project deep
+dive (queue 4, pulled forward). Detail in `HISTORY.md`.
+
+### S2 + S3 cold retest checklist (was due ~12-02)
+
+Lesson 12: 2/4 (LR-0024). Lesson 13: 3/4 (LR-0025). All repairs done in chat 11-28, same-day only:
+response destinations + preflight + `credentials` 3/4, XSS from payloads 4/4, CSP 4/4, Fetch Metadata 4/4.
+Retest cold, mixed, ~12-02: hash properties; session rules → what the attacker does; fixation; who
+receives a response (tab / iframe SOP / fetch CORS); preflight only for what a form can't send;
+cross-origin fetch omits cookies without `include`; CSRF defences → what each removes; XSS from a
+payload; CSP verdicts; Fetch Metadata verdicts incl. a relative fetch. Score the mechanism, never the
+name (his rule, 11-25). Pass ≥80% → S4 (tokens). Fetch RFC 9700 before S5.
+
+### Queue after the security track (09-26; GR already covered some)
+
+1. Exercise: evolving AI-allowed build (grid robot, three requirement drops).
+2. Code review exercise: a flawed PR diff against a clock (0007 reps done; next must need a sequence simulated, LR-0019).
+3. Lesson 4: rendering, hooks and the event loop (LR-0011; lessons 8–9 covered part).
+4. Project deep dive (career session).
+5. Bonus: Web Worker vs Service Worker sheet.
+Then Phase 2, engineering with AI (`MISSION.md`).
+
+### Carry-over from GR (fold into reps as warm-ups, 5 min, cold)
+
+- Hook drills 0010 cold retest 11-22: 9/13 (#3 guard held; #2 1/4, returned cleanup nobody calls),
+  coached to 13/13 (LR-0023). **Retest #2 cold ~11-29**, from the stub; ask who calls a returned fn.
+- `withTimeout` drops the input's rejection; clear every timer you start (LR-0019 stop conditions).
+- Cleanup timing and a stale-response sequence (LR-0021).
+- CSS: `div .selected` is descendant; cascade ≠ inheritance; specificity tuple.
+- Big-O of idiomatic JS (`reduce`+spread, string `+=`, `includes` in a loop) (LR-0020).
+- INP phase 2; `useEffect` before paint when an interaction caused it.
+
+### Weekly rhythm (40–60 min a day; bends to his day)
+
+Mon–Thu: security lesson or a timed exercise · Fri: frontend system design · Sat/Sun: career.
+**System design track:** Lesson 5 (RADIO, built, unworked) first, ~30 min; he brings the
+chat-channel drill /4 and quiz /3; grade decision 1 on picking cursor *because of* C3. Then one a
+week: data grid/dashboard, autocomplete, design system, news feed, chat (confirm order against
+`research/2026-hiring-landscape.md`).
+
+### Open, not yet scheduled
+
+- Reading Khononov, *Learning DDD* (O'Reilly), spare time, his pick 11-24. Not on the plan; tie strategic
+  design (bounded contexts) into a system design drill when he reaches it.
+
+- Request state as a discriminated union is unmeasured.
+- Generics (Q14): fold into a component-API exercise.
+- `invalidateQueries` prefix matching missed in 0005 (LR-0013).
+- Upgrade 0006's `eslint-plugin-react-hooks` (4.6.2, predates `useEffectEvent`) before reusing it.
+
