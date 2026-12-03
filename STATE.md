@@ -25,9 +25,10 @@ Two Senior FE listings (NMS UI; Platform & Asset Mgmt), detail in `career/CAREER
       Director-title line. MCP 60 s answer cold (Geomagical debrief has the corrected text).
    b. Screen basics cold: merge vs rebase, render/reconcile/commit, == coercion detail, useMemo vs
       React.memo, keys.
-   c. Timed 60-min debug exercise shaped like round 3: devices list (name, OS, memory), search,
-      filters, sort, edit modal, add-device form with a form library (he thinks React Hook Form or
-      Formik; confirm). Then polling/stale data/long-running jobs for NMS.
+   c. Timed 60-min debug exercise, ORIGINAL (different domain; never their challenge, which he has
+      a copy of): list + search + filters + sort, edit modal + mutation, add form with React Hook
+      Form. Targets: fetch res.ok/throw for React Query, invalidate after mutation, filters in
+      queryKey, virtualization/useDeferredValue/debounce. Then polling/stale data/long-running jobs for NMS.
    d. Short refreshers, talk-level only: Playwright POM, Storybook, a11y; he reads his own
       AI Playwright skill so he can explain it (not taught from VEERUM code). One NinjaOne product
       session (what NMS and the platform do) to feed why-NinjaOne.
