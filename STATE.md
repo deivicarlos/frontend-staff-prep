@@ -1,57 +1,55 @@
 # State
 
-_Updated 2026-12-02. Plan re-set 2026-09-24 ([LR-0012](learning-records/0012-reweight-to-what-screens-grade.md));
+_Updated 2026-12-03. Plan re-set 2026-09-24 ([LR-0012](learning-records/0012-reweight-to-what-screens-grade.md));
 decisions in `MISSION.md` and `career/CAREER.md`. Scores and closed items: `HISTORY.md`._
 
 ## Now: NinjaOne re-referral (12-02), top priority
 
-Two Senior FE listings (NMS UI; Platform & Asset Mgmt); detail in `career/CAREER.md`. First loop
-(Dec 2025, failed at VP): `career/private/2025-12-ninjaone-first-loop.md`. Stories:
-`career/private/2026-12-02-ninjaone-stories.md`.
+**Applied 12-03 via his friend's referral: Platform & Asset Management** (Sr. SWE, Front End
+React). NMS dropped: FedRAMP is a blocker (friend confirmed). Listing detail in `career/CAREER.md`.
+First loop (Dec 2025, failed at VP): `career/private/2025-12-ninjaone-first-loop.md`. Stories:
+`career/private/2026-12-02-ninjaone-stories.md`. Resume v1.07 sent:
+`career/private/[2026v1.07] - NinjaOne - DEV.md`.
 
-**Resume v1.07** final 12-02: `career/private/[2026v1.07] - NinjaOne - DEV.md` (Drive is the source
-of truth). He sends it to his friend; friend checks the NMS FedRAMP clause with the manager.
+The role's core is design system components (React + Storybook), accessible, composable,
+extensible UI, React Query, a11y/i18n/responsive, testing. Team owns custom fields, custom
+checklists, knowledge bases, apps/services, software licenses, asset discovery. Java backend:
+friend says nobody in the org does both; talk-level only, last item.
 
 **Prep plan, in loop order** (recruiter -> manager live code -> 2 devs debug -> VP). One per session:
 1. Screen basics, cold quiz: merge vs rebase; render/reconcile/commit; == coercion; useMemo vs
    React.memo; keys; fetch (method, headers, JSON.stringify body, signal, res.ok).
-2. NinjaOne product, 20 min, then why-NinjaOne out loud (pull not push; never money).
+2. NinjaOne product, 20 min, on this team's surfaces (custom fields, checklists, KB, license
+   tracking), then why-NinjaOne out loud (pull not push; never money).
 3. Exercise A, 60 min, no AI, ORIGINAL domain (never their challenge; he has a copy): debug a
    broken React Query list app: fetch bugs, filters as derived data, search, sort.
 4. Exercise B: edit/add with React Hook Form + useMutation + invalidateQueries (timed out here
    last time); faster-list answers: debounce, useDeferredValue, virtualization.
-5. NMS angles: polling (refetchInterval), stale data, long-running jobs.
-6. VP round: 5 stories out loud with results, Director line, Claude Code answer.
-6b. Own-work deep dive; he re-reads his own code first (never taught from VEERUM code), explains,
+5. Design system, from zero: accessibility tree, roles/names/states, focus management, keyboard
+   patterns (APG); then a timed build of one composable accessible component (compound
+   components or slots, controlled/uncontrolled, forwarded props/ref), a Storybook story and an
+   RTL test by role. His Storybook is ~3 yrs old: claim only that.
+6. i18n + responsive, talk-level: Intl (dates, numbers, plurals), string extraction, text
+   expansion and RTL, logical CSS properties, container vs media queries.
+7. VP round: 5 stories out loud with results, Director line, Claude Code answer. "Lead
+   cross-team initiatives" is in the listing: have one story for it.
+7b. Own-work deep dive; he re-reads his own code first (never taught from VEERUM code), explains,
    I probe: MCP assistant (60 s answer in Geomagical debrief), PDF viewer (react-pdf + canvas,
    why canvas), TTI refactor (what changed), AI Playwright skill, 360° viewer (krpano hotspots,
-   `spheretoscreen` or own math), shadcn library, advanced search, his Node/Express endpoint work (rare; refresh from his PRs). Can't explain in 2 min -> reword.
-7. AI-assisted exercise with CLAUDE.md + a hook (so he has used hooks).
-8. Talk-level refreshers: Playwright POM, Storybook, a11y (semantic HTML first, focus, axe).
+   `spheretoscreen` or own math), shadcn library (design-system angle now), advanced search, his
+   Node/Express endpoint work. Can't explain in 2 min -> reword.
+8. AI-assisted exercise with CLAUDE.md + a hook (so he has used hooks).
+9. Refreshers: Playwright POM, testing philosophy (what to test, by role, not implementation).
+10. Last, only if time: Java backend talk-level (Spring Boot REST mapped onto his Express).
 Homework: Snyk details from his PR history (library, delay, who decided).
 
 Parked until NinjaOne is done (all in `HISTORY.md`, "Parked 2026-12-02"): S2+S3 cold retest,
 GR carry-over warm-ups incl. hook drill #2, exercise 0012, weekly rhythm + system design track,
 the old queue, open items (DDD reading, generics, invalidateQueries prefix).
 
-## Security, AuthN and AuthZ: zero to hero (his ask, 2026-10-08)
+## Security track (S1–S8): parked
 
-For system design rounds and Staff discussions. One lesson per session, from zero, each ending in
-a cold retrieval check against a clock. Sources: `RESOURCES.md` auth section; fetch RFC 9700 and
-OWASP API Top 10 before S5 and S7.
-
-| # | Lesson | Status |
-|---|---|---|
-| S1 | How the browser talks to servers: origins, cookies, SOP, CORS, the two gates | lesson 11: 1/5; retests 10-28 1/5, 10-29 5/5 (LR-0022). Cleared |
-| S2 | AuthN from zero: password hashing, server sessions (ID, store, fixation, timeouts, logout), MFA/passkeys | lesson 12: 2/4 (LR-0024); retest parked |
-| S3 | Attacks on a logged-in user: XSS, CSRF, cookie flags, CSP. [Lesson 6](lessons/0006-the-browser-attaches-the-cookie.html) exists: retake or rebuild after S1–S2 | lesson 6: 2/5 (LR-0014); lesson 13: 3/4 (LR-0025); repaired 11-28; retest parked |
-| S4 | Tokens: JWT, signing and validation, sessions vs JWT, access + refresh, revocation | |
-| S5 | OAuth 2 and OIDC: delegation, roles, Code + PKCE, ID vs access token, SSO | |
-| S6 | SPA login architectures: BFF, token-mediating backend, browser client, server sessions | |
-| S7 | AuthZ: RBAC/ABAC/ReBAC, enforce on the server, scopes vs permissions, multi-tenancy, BOLA | |
-| S8 | Staff synthesis: auth in a design round, out loud, against a clock; one reference sheet | |
-
-His setup (Node BFF, Passport + Auth0, express-session) only places him; never teach VEERUM's code.
+Table and status moved to `HISTORY.md`, "Parked 2026-12-02". Resume after NinjaOne.
 
 ## How to work with him now
 
