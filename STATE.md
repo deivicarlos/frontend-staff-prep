@@ -18,14 +18,18 @@ Two Senior FE listings (NMS UI; Platform & Asset Mgmt), detail in `career/CAREER
 2. Prep plan (first loop: `career/private/2025-12-ninjaone-first-loop.md`; it was recruiter
    basics, manager live coding, a 60-min debug of a broken React Query devices app with 2 devs,
    then the VP round he failed):
-   a. VP round first: why-move rewritten as pull toward NinjaOne (no "company not doing well");
-      3 STAR stories with results (incident/mistake, unmotivated teammate, a technical decision);
-      Director-title line. He says them out loud, I grade.
-   b. Screen basics cold: merge vs rebase (failed last time), render/reconcile/commit (not
-      "copy of the DOM"), == vs ===, useMemo vs React.memo, keys.
-   c. Timed debug exercise: broken React Query list + filter + edit modal app, 60 min; then
-      NMS angles: polling/refetchInterval, stale data, long-running jobs.
-   d. Refreshers: Playwright POM, Storybook stories/controls, a11y basics (Platform).
+   a. VP round first. Why-move: his 12-02 draft (7 yrs, goals met, friend, keep coding) plus real
+      reasons made sayable (scale, careful releases, stability; never money). Stories: he won't
+      invent (right); mine real adjacent ones with specific prompts, use "closest I've had".
+      Director-title line. MCP 60 s answer cold (Geomagical debrief has the corrected text).
+   b. Screen basics cold: merge vs rebase, render/reconcile/commit, == coercion detail, useMemo vs
+      React.memo, keys.
+   c. Timed 60-min debug exercise shaped like round 3: devices list (name, OS, memory), search,
+      filters, sort, edit modal, add-device form with a form library (he thinks React Hook Form or
+      Formik; confirm). Then polling/stale data/long-running jobs for NMS.
+   d. Short refreshers, talk-level only: Playwright POM, Storybook, a11y; he reads his own
+      AI Playwright skill so he can explain it (not taught from VEERUM code). One NinjaOne product
+      session (what NMS and the platform do) to feed why-NinjaOne.
 Carried: hook drill #2 cold; exercise 0012; S2+S3 retest (below) may slip for this.
 
 ## Then: cold S2 + S3 retest ~12-02, then S4
