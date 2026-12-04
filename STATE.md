@@ -29,7 +29,7 @@ friend says nobody in the org does both; talk-level only, last item.
 2. ~~Reasons for changing~~ FINAL v1 done 12-03 (main + 5 follow-ups, his words). Weakest live:
    the "less-experienced manager" one (first take defensive). Why-NinjaOne still generic.
 2b. ~~Listing + product brief~~ done 12-03 (`career/private/2026-12-03-ninjaone-platform-asset-listing.md`).
-   Open: his rewrite of the why-NinjaOne sentence; his 30 s teach-back of custom fields (asked 12-03).
+   Why-NinjaOne stays scale + learning (his call; no team line). Open: his 30 s teach-back of custom fields (asked 12-03).
 3. **Next.** Exercise A, 60 min, no AI, ORIGINAL domain (never their challenge; he has a copy): debug a
    broken React Query list app: fetch bugs, filters as derived data, search, sort.
 4. Exercise B: edit/add with React Hook Form + useMutation + invalidateQueries (timed out here
