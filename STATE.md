@@ -30,8 +30,12 @@ friend says nobody in the org does both; talk-level only, last item.
    the "less-experienced manager" one (first take defensive). Why-NinjaOne still generic.
 2b. ~~Listing + product brief~~ done 12-03 (`career/private/2026-12-03-ninjaone-platform-asset-listing.md`).
    Why-NinjaOne stays scale + learning (his call; no team line). Open: his 30 s teach-back of custom fields (asked 12-03).
-3. **Next.** Exercise A, 60 min, no AI, ORIGINAL domain (never their challenge; he has a copy): debug a
-   broken React Query list app: fetch bugs, filters as derived data, search, sort.
+3. **Next: `exercises/0013-query-drills`** (pre-A, his ask 12-03): TanStack Query from zero, docs
+   open, no AI, ~60-75 min, 6 drills (keys, derived data, keepPreviousData, signal, mutation +
+   prefix invalidation). Grade with `grade-exercise` on his paste.
+3b. Then **Exercise A = `exercises/0014-book-catalog`**: 60 min, no AI, 8 chained bugs (fetch
+   URL/body, encoding, derived rows via effect + in-place sort, string comparator, stale search
+   deps, debounce, race, searching state). Built + verified red/green, light+dark, 12-03.
 4. Exercise B: edit/add with React Hook Form + useMutation + invalidateQueries (timed out here
    last time); faster-list answers: debounce, useDeferredValue, virtualization.
 5. Design system, from zero: accessibility tree, roles/names/states, focus management, keyboard
