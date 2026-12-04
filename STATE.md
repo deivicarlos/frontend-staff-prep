@@ -28,11 +28,9 @@ friend says nobody in the org does both; talk-level only, last item.
 **Prep plan, in loop order** (recruiter -> manager live code -> 2 devs debug -> VP). One per session:
 2. ~~Reasons for changing~~ FINAL v1 done 12-03 (main + 5 follow-ups, his words). Weakest live:
    the "less-experienced manager" one (first take defensive). Why-NinjaOne still generic.
-2b. **Next.** First: he pastes the Platform & Asset Mgmt listing; save it to `career/private/`
-   (only my summary exists; don't claim team facts beyond it). Then NinjaOne product, 20 min, this
-   team's surfaces (custom fields, checklists, KB, licenses); end with one team-specific sentence
-   for his why-NinjaOne.
-3. Exercise A, 60 min, no AI, ORIGINAL domain (never their challenge; he has a copy): debug a
+2b. ~~Listing + product brief~~ done 12-03 (`career/private/2026-12-03-ninjaone-platform-asset-listing.md`).
+   Open: his rewrite of the why-NinjaOne sentence; his 30 s teach-back of custom fields (asked 12-03).
+3. **Next.** Exercise A, 60 min, no AI, ORIGINAL domain (never their challenge; he has a copy): debug a
    broken React Query list app: fetch bugs, filters as derived data, search, sort.
 4. Exercise B: edit/add with React Hook Form + useMutation + invalidateQueries (timed out here
    last time); faster-list answers: debounce, useDeferredValue, virtualization.
