@@ -372,3 +372,5 @@ Each answer partial or with a factual error; every teach-back fixed it.
 - memo: definitions close; claimed memo child re-renders whenever parent does. Missed the new-reference failure.
 - Keys: "when index is fine" right; mechanism ("gap") wrong.
 - fetch: `Method` capitalised, `type` instead of headers, object body, no signal, wrong URL; res.ok without the why. Dropped stated setup again (signal, URL).
+
+- 2026-12-03: Reasons for change, career-session. FINAL v1 (main + why now, why not EM, less-experienced manager, bored, Director line) in career/private/2026-12-03-reasons-for-change.md. First "less-experienced manager" take was defensive; fixed on redo.

@@ -1,6 +1,6 @@
 # State
 
-_Updated 2026-12-03. Plan re-set 2026-09-24 ([LR-0012](learning-records/0012-reweight-to-what-screens-grade.md));
+_Updated 2026-12-03 (late). Plan re-set 2026-09-24 ([LR-0012](learning-records/0012-reweight-to-what-screens-grade.md));
 decisions in `MISSION.md` and `career/CAREER.md`. Scores and closed items: `HISTORY.md`._
 
 ## Now: NinjaOne re-referral (12-02), top priority
@@ -21,17 +21,17 @@ friend says nobody in the org does both; talk-level only, last item.
   days. List: POST fetch typed (method, headers, stringify, signal, res.ok + why: fetch rejects
   only on network/abort); when memo fails (new refs, Object.is); `==` by type, symmetric, null
   rule; useEffect after paint; index-key mechanism; rebase = new commit per commit, not shared.
-- Once item 2 has a version: his "why change" answer out loud (dictated), checked against the
-  written version. Goal: he can say it in his sleep. The reason itself may change.
+- His "why change" answer out loud (dictated), cold, main answer + one follow-up, checked against
+  FINAL v1 in `career/private/2026-12-03-reasons-for-change.md`. Goal: in his sleep. Start 12-04
+  (same-day retests don't count as cold).
 
 **Prep plan, in loop order** (recruiter -> manager live code -> 2 devs debug -> VP). One per session:
-1. ~~Screen basics cold quiz~~ done 12-03, 0/6 clean (HISTORY); misses feed the opener.
-2. **Reasons for changing, one or more `career-session`s (his ask, 12-03; next).** He may change
-   the reason: rework it first, then pressure-test with VP follow-ups (why leave Director, why IC,
-   why now, why not EM, won't you get bored, why NinjaOne). First loop failed at VP on a thin
-   why-IC (`career/CAREER.md`). Pull not push; never money. Write the final version to
-   `career/private/`; from then on it's in every opener.
-2b. NinjaOne product, 20 min, this team's surfaces (custom fields, checklists, KB, licenses).
+2. ~~Reasons for changing~~ FINAL v1 done 12-03 (main + 5 follow-ups, his words). Weakest live:
+   the "less-experienced manager" one (first take defensive). Why-NinjaOne still generic.
+2b. **Next.** First: he pastes the Platform & Asset Mgmt listing; save it to `career/private/`
+   (only my summary exists; don't claim team facts beyond it). Then NinjaOne product, 20 min, this
+   team's surfaces (custom fields, checklists, KB, licenses); end with one team-specific sentence
+   for his why-NinjaOne.
 3. Exercise A, 60 min, no AI, ORIGINAL domain (never their challenge; he has a copy): debug a
    broken React Query list app: fetch bugs, filters as derived data, search, sort.
 4. Exercise B: edit/add with React Hook Form + useMutation + invalidateQueries (timed out here
