@@ -1,6 +1,6 @@
 # State
 
-_Updated 2026-12-03. Plan re-set 2026-09-24 ([LR-0012](learning-records/0012-reweight-to-what-screens-grade.md));
+_Updated 2026-12-03 (quiz). Plan re-set 2026-09-24 ([LR-0012](learning-records/0012-reweight-to-what-screens-grade.md));
 decisions in `MISSION.md` and `career/CAREER.md`. Scores and closed items: `HISTORY.md`._
 
 ## Now: NinjaOne re-referral (12-02), top priority
@@ -17,8 +17,9 @@ checklists, knowledge bases, apps/services, software licenses, asset discovery. 
 friend says nobody in the org does both; talk-level only, last item.
 
 **Prep plan, in loop order** (recruiter -> manager live code -> 2 devs debug -> VP). One per session:
-1. Screen basics, cold quiz: merge vs rebase; render/reconcile/commit; == coercion; useMemo vs
-   React.memo; keys; fetch (method, headers, JSON.stringify body, signal, res.ok).
+1. ~~Screen basics cold quiz~~ done 12-03, 0/6 clean (HISTORY). **Next session opens with a cold
+   retest, 5 min:** type the POST fetch (method, headers, stringify, signal, res.ok and WHY:
+   fetch rejects only on network/abort); say when memo fails (new object/fn refs per render).
 2. NinjaOne product, 20 min, on this team's surfaces (custom fields, checklists, KB, license
    tracking), then why-NinjaOne out loud (pull not push; never money).
 3. Exercise A, 60 min, no AI, ORIGINAL domain (never their challenge; he has a copy): debug a

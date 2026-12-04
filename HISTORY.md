@@ -362,3 +362,13 @@ week: data grid/dashboard, autocomplete, design system, news feed, chat (confirm
 - `invalidateQueries` prefix matching missed in 0005 (LR-0013).
 - Upgrade 0006's `eslint-plugin-react-hooks` (4.6.2, predates `useEffectEvent`) before reusing it.
 
+
+## 2026-12-03: NinjaOne screen-basics cold quiz (prep item 1), 0/6 clean
+
+Each answer partial or with a factual error; every teach-back fixed it.
+- Rebase: shape right; said it replays "as a single commit" (that's squash); missed "never rebase shared commits" until told.
+- Phases: had diffing, didn't name trigger/render/commit/paint; missed useEffect after paint.
+- `==`: values right; mechanism wrong ("both falsy"); asked if side matters (no, symmetric, by type).
+- memo: definitions close; claimed memo child re-renders whenever parent does. Missed the new-reference failure.
+- Keys: "when index is fine" right; mechanism ("gap") wrong.
+- fetch: `Method` capitalised, `type` instead of headers, object body, no signal, wrong URL; res.ok without the why. Dropped stated setup again (signal, URL).
