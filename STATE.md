@@ -18,21 +18,26 @@ friend says nobody in the org does both; talk-level only, last item.
 
 **Every session opens with (his ask, 12-03), ~8 min, before new material:**
 - Cold retest, 5 min, from the misses list; drop an item after 2 clean cold passes on different
-  days. List: POST fetch typed (method, headers, stringify, signal, res.ok + why: fetch rejects
-  only on network/abort); when memo fails (new refs, Object.is); `==` by type, symmetric, null
-  rule; useEffect after paint; index-key mechanism; rebase = new commit per commit, not shared.
-- His "why change" answer out loud (dictated), cold, main answer + one follow-up, checked against
-  FINAL v1 in `career/private/2026-12-03-reasons-for-change.md`. Goal: in his sleep. Start 12-04
-  (same-day retests don't count as cold).
+  days. List (passes so far): POST fetch typed in VS Code (signal is `AbortSignal`, `res.ok` is a
+  property; the why: 4xx/5xx resolve with ok false, fetch rejects only on network/abort; he had it
+  backwards 12-04) (0); when memo fails (1, 12-04); useEffect after paint (1); index-key mechanism
+  (1); rebase: each replayed commit is new (new parent -> new hash), main's commits untouched,
+  teammate on old commits diverges (0; taught 12-04). `==` dropped (his call 12-04): keep only
+  null == undefined, 1 == '1', `x == null` idiom.
+- His "why change" answer out loud, cold, main + one follow-up, vs FINAL v1 in
+  `career/private/2026-12-03-reasons-for-change.md`. 12-04: main went generic ("new challenges and
+  opportunities"), dropped pulled-from-code, sideline and "haven't worked at that scale". Why-not-EM
+  good but repeated "sideline" and dropped the Staff line. Retest main first next session.
 
 **Prep plan, in loop order** (recruiter -> manager live code -> 2 devs debug -> VP). One per session:
 2. ~~Reasons for changing~~ FINAL v1 done 12-03 (main + 5 follow-ups, his words). Weakest live:
    the "less-experienced manager" one (first take defensive). Why-NinjaOne still generic.
 2b. ~~Listing + product brief~~ done 12-03 (`career/private/2026-12-03-ninjaone-platform-asset-listing.md`).
    Why-NinjaOne stays scale + learning (his call; no team line). Open: his 30 s teach-back of custom fields (asked 12-03).
-3. **Next: `exercises/0013-query-drills`** (pre-A, his ask 12-03): TanStack Query from zero, docs
-   open, no AI, ~60-75 min, 6 drills (keys, derived data, keepPreviousData, signal, mutation +
-   prefix invalidation). Grade with `grade-exercise` on his paste.
+3. **Next: `exercises/0013-query-drills` drill 2** (keys + URLSearchParams). Drill 1 done and
+   committed 12-04 (teach-back: fetch is triggered by a subscriber/refetch/invalidation on a stale
+   entry, not staleness alone; data persists through a failed refetch, so `isError` before data).
+   Drills 2-6 one by one; I check each against its "Done when". Grade with `grade-exercise` at the end.
 3b. Then **Exercise A = `exercises/0014-book-catalog`**: 60 min, no AI, 8 chained bugs (fetch
    URL/body, encoding, derived rows via effect + in-place sort, string comparator, stale search
    deps, debounce, race, searching state). Built + verified red/green, light+dark, 12-03.

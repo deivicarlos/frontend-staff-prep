@@ -8,7 +8,11 @@ import "./index.css";
 // The team's client config. Not a bug: leave it.
 const queryClient = new QueryClient({
   defaultOptions: {
-    queries: { staleTime: 60_000, retry: false, refetchOnWindowFocus: false },
+    queries: {
+      staleTime: 60_000,
+      retry: false,
+      refetchOnWindowFocus: false,
+    },
   },
 });
 

@@ -374,3 +374,12 @@ Each answer partial or with a factual error; every teach-back fixed it.
 - fetch: `Method` capitalised, `type` instead of headers, object body, no signal, wrong URL; res.ok without the why. Dropped stated setup again (signal, URL).
 
 - 2026-12-03: Reasons for change, career-session. FINAL v1 (main + why now, why not EM, less-experienced manager, bored, Director line) in career/private/2026-12-03-reasons-for-change.md. First "less-experienced manager" take was defensive; fixed on redo.
+
+## 2026-12-04: cold retest 3/6 clean; 0013 drill 1 done
+
+- Clean: memo (Object.is, new refs), useEffect after paint, index key. Misses: fetch (typed
+  `AbortController`, `res.ok()`, said res.ok catches network errors), `==` (said not symmetric,
+  null rule via falsy; item dropped at his call), rebase (missed new commit per commit).
+- Why change: generic main answer; why-not-EM close to FINAL v1.
+- Drill 1: first pass rendered title only and "42 Books" (skimmed the spec; row format was not in
+  drill 1's Done-when, fixed in START-HERE). Clean after fixes.
