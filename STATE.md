@@ -20,24 +20,32 @@ friend says nobody in the org does both; talk-level only, last item.
 - Cold retest, 5 min, from the misses list; drop an item after 2 clean cold passes on different
   days. List (passes so far): POST fetch typed in VS Code (signal is `AbortSignal`, `res.ok` is a
   property; the why: 4xx/5xx resolve with ok false, fetch rejects only on network/abort; he had it
-  backwards 12-04) (0); when memo fails (1, 12-04); useEffect after paint (1); index-key mechanism
-  (1); rebase: each replayed commit is new (new parent -> new hash), main's commits untouched,
-  teammate on old commits diverges (0; taught 12-04). `==` dropped (his call 12-04): keep only
-  null == undefined, 1 == '1', `x == null` idiom.
+  backwards 12-04) (1, 12-05 code clean; the why not said yet, ask it); when memo fails (1; 12-05
+  partial: said "not memoized", no Object.is, no context/own-state); index-key mechanism (1; 12-05
+  partial: no "state/DOM stays with the position"); rebase: each replayed commit is new (new
+  parent -> new hash), main's commits untouched, teammate on old commits diverges (0; 12-05 missed
+  again, said only "linear history"). Dropped: useEffect after paint (2 passes, 12-05 incl. the
+  click exception); `==` (his call 12-04). Add (0): staleTime vs gcTime (what each decides).
 - His "why change" answer out loud, cold, main + one follow-up, vs FINAL v1 in
   `career/private/2026-12-03-reasons-for-change.md`. 12-04: main went generic ("new challenges and
   opportunities"), dropped pulled-from-code, sideline and "haven't worked at that scale". Why-not-EM
-  good but repeated "sideline" and dropped the Staff line. Retest main first next session.
+  good but repeated "sideline" and dropped the Staff line. 12-05 (typed): pulled-from-code and
+  sideline back; dropped 7 yrs/3 leading and the whole why-NinjaOne close (scale); opened with
+  "things I didn't like" (invites the politics follow-up). Retest main first next session.
 
 **Prep plan, in loop order** (recruiter -> manager live code -> 2 devs debug -> VP). One per session:
 2. ~~Reasons for changing~~ FINAL v1 done 12-03 (main + 5 follow-ups, his words). Weakest live:
    the "less-experienced manager" one (first take defensive). Why-NinjaOne still generic.
 2b. ~~Listing + product brief~~ done 12-03 (`career/private/2026-12-03-ninjaone-platform-asset-listing.md`).
    Why-NinjaOne stays scale + learning (his call; no team line). Open: his 30 s teach-back of custom fields (asked 12-03).
-3. **Next: `exercises/0013-query-drills` drill 2** (keys + URLSearchParams). Drill 1 done and
+3. **Next: `exercises/0013-query-drills` drill 3.** Drill 2 done 12-06 (Done-when verified by him:
+   one Fantasy request; no Loading on switch). Needed: didn't know URLSearchParams (learned from
+   MDN); first sentence missed stale-cached-shows-at-once + background refetch, and gcTime
+   eviction (taught); comment explains staleness but not that the key is the cache entry's identity.
+   Drill 1 done
    committed 12-04 (teach-back: fetch is triggered by a subscriber/refetch/invalidation on a stale
    entry, not staleness alone; data persists through a failed refetch, so `isError` before data).
-   Drills 2-6 one by one; I check each against its "Done when". Grade with `grade-exercise` at the end.
+   Drills 3-6 one by one; I check each against its "Done when". Grade with `grade-exercise` at the end.
 3b. Then **Exercise A = `exercises/0014-book-catalog`**: 60 min, no AI, 8 chained bugs (fetch
    URL/body, encoding, derived rows via effect + in-place sort, string comparator, stale search
    deps, debounce, race, searching state). Built + verified red/green, light+dark, 12-03.
