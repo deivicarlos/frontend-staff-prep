@@ -1,6 +1,6 @@
 # State
 
-_Updated 2026-12-03 (late). Plan re-set 2026-09-24 ([LR-0012](learning-records/0012-reweight-to-what-screens-grade.md));
+_Updated 2026-12-09. Plan re-set 2026-09-24 ([LR-0012](learning-records/0012-reweight-to-what-screens-grade.md));
 decisions in `MISSION.md` and `career/CAREER.md`. Scores and closed items: `HISTORY.md`._
 
 ## Now: NinjaOne re-referral (12-02), top priority
@@ -17,17 +17,20 @@ checklists, knowledge bases, apps/services, software licenses, asset discovery. 
 friend says nobody in the org does both; talk-level only, last item.
 
 **Every session opens with (his ask, 12-03), ~8 min, before new material:**
-- Cold retest, 5 min, from the misses list; drop an item after 2 clean cold passes on different
-  days. List (passes so far): POST fetch typed in VS Code (signal is `AbortSignal`, `res.ok` is a
-  property; the why: 4xx/5xx resolve with ok false, fetch rejects only on network/abort; he had it
-  backwards 12-04) (1, 12-05 code clean; the why not said yet, ask it); when memo fails (1; 12-05
-  partial: said "not memoized", no Object.is, no context/own-state); index-key mechanism (1; 12-05
-  partial: no "state/DOM stays with the position"); rebase: each replayed commit is new (new
-  parent -> new hash), main's commits untouched, teammate on old commits diverges (0; 12-05 missed
-  again, said only "linear history"). Dropped: useEffect after paint (2 passes, 12-05 incl. the
-  click exception); `==` (his call 12-04). Add (0): staleTime vs gcTime (what each decides).
-- His "why change" answer out loud, cold, main + one follow-up, vs FINAL v1 in
-  `career/private/2026-12-03-reasons-for-change.md`. 12-04: main went generic ("new challenges and
+- Cold retest, 5 min, from the misses list; ONE question per turn, scoped exactly (his ask 12-09:
+  the memo question said "parent render", then I graded context/own-state as misses). Drop an item
+  after 2 clean cold passes on different days. List (passes): index-key mechanism (1; 12-09 partial:
+  had the shift, but said the typed text follows the data; DOM/state stays with the position); rebase:
+  new parent -> new hash, main untouched, teammate's old commits diverge, plain pull duplicates
+  (0; 12-09 had only "new hash"); staleTime vs gcTime (0; 12-09: said stale data is refetched
+  "instead of" used; misses stale-shown-at-once + background refetch, same as drill 2; gcTime right,
+  but blurred it with staleness); what memo can't block: context, own state (0, new 12-09); key change
+  = remount not re-render (0, new 12-09). Dropped 12-09: fetch why (2), memo/Object.is (2).
+  Earlier drops: useEffect after paint, `==`.
+- His "why change" answer out loud, cold. 12-09 HIS CALL: main is company-agnostic; "why here" is
+  separate, researched per company (have 2 sentences ready for the NinjaOne VP). Check 4 beats: 7 yrs,
+  last 3 leading -> pulled from code, stopped getting better -> game vs sideline -> chose IC knowing
+  the cost. 12-09: had beats 3+4; opened "looking for new opportunities" (generic again). Older notes: 12-04: main went generic ("new challenges and
   opportunities"), dropped pulled-from-code, sideline and "haven't worked at that scale". Why-not-EM
   good but repeated "sideline" and dropped the Staff line. 12-05 (typed): pulled-from-code and
   sideline back; dropped 7 yrs/3 leading and the whole why-NinjaOne close (scale); opened with
