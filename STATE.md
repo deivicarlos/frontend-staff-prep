@@ -41,7 +41,12 @@ friend says nobody in the org does both; talk-level only, last item.
    the "less-experienced manager" one (first take defensive). Why-NinjaOne still generic.
 2b. ~~Listing + product brief~~ done 12-03 (`career/private/2026-12-03-ninjaone-platform-asset-listing.md`).
    Why-NinjaOne stays scale + learning (his call; no team line). Open: his 30 s teach-back of custom fields (asked 12-03).
-3. **Next: `exercises/0013-query-drills` drill 5.** Drill 4 done 12-09: logic right 1st try; passed
+3. **Next: `exercises/0013-query-drills` drill 5 (cancellation: `signal` into fetch). Not started;
+   paused 12-09 at his request.** 12-09 also: taught index-key (instances matched by key; props move,
+   state/DOM stays) and rebase (new parent -> new hash; merge vs rebase; shared = someone has your
+   commits, incl. epic branch, stacked branches, squash-merge) from the mechanism; both retest cold
+   next session. Open check he skipped: controlled inputs (`value={item.text}`) + index keys, does the
+   text land on the wrong row? (No: value comes from props; focus/own state would still be wrong.) Drill 4 done 12-09: logic right 1st try; passed
    `q=` to a `query` prop (tsc fail, uncontrolled input; Vite hid it); notice answer had "own cache
    entry" but not "component reads only its current key's entry" until prompted (same gap as drill 2).
    Drill 3 done 12-09 on 2nd try (Done-when verified
