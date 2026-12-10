@@ -383,3 +383,40 @@ Each answer partial or with a factual error; every teach-back fixed it.
 - Why change: generic main answer; why-not-EM close to FINAL v1.
 - Drill 1: first pass rendered title only and "42 Books" (skimmed the spec; row format was not in
   drill 1's Done-when, fixed in START-HERE). Clean after fixes.
+
+
+## 2026-12-09: moved from STATE (why-change history, 0013 drills 1-4)
+
+- His "why change" answer out loud, cold. 12-09 HIS CALL: main is company-agnostic; "why here" is
+  separate, researched per company (have 2 sentences ready for the NinjaOne VP). Check 4 beats: 7 yrs,
+  last 3 leading -> pulled from code, stopped getting better -> game vs sideline -> chose IC knowing
+  the cost. 12-09: had beats 3+4; opened "looking for new opportunities" (generic again). Older notes: 12-04: main went generic ("new challenges and
+  opportunities"), dropped pulled-from-code, sideline and "haven't worked at that scale". Why-not-EM
+  good but repeated "sideline" and dropped the Staff line. 12-05 (typed): pulled-from-code and
+  sideline back; dropped 7 yrs/3 leading and the whole why-NinjaOne close (scale); opened with
+  "things I didn't like" (invites the politics follow-up). Retest main first next session.
+
+**Prep plan, in loop order** (recruiter -> manager live code -> 2 devs debug -> VP). One per session:
+2. ~~Reasons for changing~~ FINAL v1 done 12-03 (main + 5 follow-ups, his words). Weakest live:
+   the "less-experienced manager" one (first take defensive). Why-NinjaOne still generic.
+2b. ~~Listing + product brief~~ done 12-03 (`career/private/2026-12-03-ninjaone-platform-asset-listing.md`).
+   Why-NinjaOne stays scale + learning (his call; no team line). Open: his 30 s teach-back of custom fields (asked 12-03).
+3. **Next: `exercises/0013-query-drills` drill 5 (cancellation: `signal` into fetch). Not started;
+   paused 12-09 at his request.** 12-09 also: taught index-key (instances matched by key; props move,
+   state/DOM stays) and rebase (new parent -> new hash; merge vs rebase; shared = someone has your
+   commits, incl. epic branch, stacked branches, squash-merge) from the mechanism; both retest cold
+   next session. Open check he skipped: controlled inputs (`value={item.text}`) + index keys, does the
+   text land on the wrong row? (No: value comes from props; focus/own state would still be wrong.) Drill 4 done 12-09: logic right 1st try; passed
+   `q=` to a `query` prop (tsc fail, uncontrolled input; Vite hid it); notice answer had "own cache
+   entry" but not "component reads only its current key's entry" until prompted (same gap as drill 2).
+   Drill 3 done 12-09 on 2nd try (Done-when verified
+   vs data: Beowulf first, C# in Depth last, 31 available). 1st try: useMemo after early return
+   (hooks crash on fresh load; HMR cache hid it), `data.sort` mutated the query cache (the stated
+   rule), "Available only" built as a sort option, not a checkbox (spec-to-task miss, LR-0009). Drill 2 done 12-06 (Done-when verified by him:
+   one Fantasy request; no Loading on switch). Needed: didn't know URLSearchParams (learned from
+   MDN); first sentence missed stale-cached-shows-at-once + background refetch, and gcTime
+   eviction (taught); comment explains staleness but not that the key is the cache entry's identity.
+   Drill 1 done
+   committed 12-04 (teach-back: fetch is triggered by a subscriber/refetch/invalidation on a stale
+   entry, not staleness alone; data persists through a failed refetch, so `isError` before data).
+   Drills 3-6 one by one; I check each against its "Done when". Grade with `grade-exercise` at the end.
