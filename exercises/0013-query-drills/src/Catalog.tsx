@@ -1,18 +1,19 @@
 // The drills grow this one component, 1 through 6. Spec in START-HERE.md.
 // Row format: Dune · Frank Herbert · 1965 · Sci-fi · 2 available
 
-import { useQuery } from "@tanstack/react-query";
+import { keepPreviousData, useQuery } from "@tanstack/react-query";
 import { fetchBooks, GENRES, type Book, type GenreFilter } from "./api";
 import { useMemo, useState } from "react";
 
-// **3 · Derived data: no state, no effect.** _Read:_ nothing new. This is React: compute during
-// render.
-// Add a sort `<select>` (_Title (A–Z)_, _Year (oldest first)_) and an _Available only_ checkbox.
-// The visible rows are **computed** from `data`: no `useState` holding rows, no `useEffect`, and
-// `data` is never mutated (`.sort()` sorts in place, so copy first or use `toSorted`).
-// **Done when:** _Year (oldest first)_ under _All genres_ puts
-// `Beowulf · Unknown · 975 · Classics · 1 available` first and `C# in Depth` last. _Available
-// only_ shows `31 books`. Searching `Catalog.tsx` for `useEffect` finds nothing.
+// **4 · Search in the key, and keep the old rows.** _Read:_ Paginated Queries (the
+// `placeholderData` part).
+// Add a search box. Send `q` from `fetchBooks` and put it in the key next to the genre. On its own,
+// each new term is a new entry with no data, so the list jumps to `Loading…`. Fix that with
+// `placeholderData: keepPreviousData`, and show `Searching…` next to the box while `isFetching`.
+// **Done when:** from the full list, type `d`. For its 2.5 s the 42 rows stay and `Searching…`
+// shows. Then finish `dune`: the list ends on exactly `Dune` and `Dune Messiah`, and `Searching…`
+// is gone.
+// **Notice:** `d` answers _after_ `dune`, so why doesn't it overwrite the list? (Answer: keys.)
 
 type GenreSelectProps = {
   selectedGenre: GenreFilter;
@@ -71,15 +72,37 @@ export function SortList({
   );
 }
 
+type SearchInputProps = {
+  query: string;
+  isFetching: boolean;
+  onChange: (q: string) => void;
+};
+export function SearchInput({ query, isFetching, onChange }: SearchInputProps) {
+  return (
+    <div>
+      <input
+        placeholder="Search books"
+        value={query}
+        onChange={(e) => onChange(e.target.value)}
+      />
+      {isFetching && <span>Searching...</span>}
+    </div>
+  );
+}
+
 export function Catalog() {
   const [genre, setGenre] = useState<GenreFilter>("all");
   const [sortBy, setSortBy] = useState<SortOptions>("title");
   const [available, setAvailable] = useState(false);
+  const [query, setQuery] = useState("");
 
-  /* Stale time is set to 60 seconds, any genre request coming inside those 60 seconds wont trigger a refetch if the data is there */
-  const { data, isPending, refetch, isError } = useQuery({
-    queryKey: ["books", genre],
-    queryFn: () => fetchBooks(genre),
+  /**
+   * Each query key is a different cache entry. Only the entry that matches the current query value will be displayed
+   */
+  const { data, isPending, refetch, isError, isFetching } = useQuery({
+    queryKey: ["books", genre, query],
+    queryFn: () => fetchBooks(query, genre),
+    placeholderData: keepPreviousData,
   });
 
   const filteredData = useMemo((): Book[] => {
@@ -114,6 +137,7 @@ export function Catalog() {
 
   return (
     <div>
+      <SearchInput query={query} onChange={setQuery} isFetching={isFetching} />
       <button onClick={() => refetch()}>Refetch</button>
       <GenreSelect onChange={setGenre} selectedGenre={genre} />
       <SortList

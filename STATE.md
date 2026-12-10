@@ -41,7 +41,10 @@ friend says nobody in the org does both; talk-level only, last item.
    the "less-experienced manager" one (first take defensive). Why-NinjaOne still generic.
 2b. ~~Listing + product brief~~ done 12-03 (`career/private/2026-12-03-ninjaone-platform-asset-listing.md`).
    Why-NinjaOne stays scale + learning (his call; no team line). Open: his 30 s teach-back of custom fields (asked 12-03).
-3. **Next: `exercises/0013-query-drills` drill 4.** Drill 3 done 12-09 on 2nd try (Done-when verified
+3. **Next: `exercises/0013-query-drills` drill 5.** Drill 4 done 12-09: logic right 1st try; passed
+   `q=` to a `query` prop (tsc fail, uncontrolled input; Vite hid it); notice answer had "own cache
+   entry" but not "component reads only its current key's entry" until prompted (same gap as drill 2).
+   Drill 3 done 12-09 on 2nd try (Done-when verified
    vs data: Beowulf first, C# in Depth last, 31 available). 1st try: useMemo after early return
    (hooks crash on fresh load; HMR cache hid it), `data.sort` mutated the query cache (the stated
    rule), "Available only" built as a sort option, not a checkbox (spec-to-task miss, LR-0009). Drill 2 done 12-06 (Done-when verified by him:
