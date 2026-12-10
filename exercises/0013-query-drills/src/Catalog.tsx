@@ -2,16 +2,17 @@
 // Row format: Dune · Frank Herbert · 1965 · Sci-fi · 2 available
 
 import { useQuery } from "@tanstack/react-query";
-import { fetchBooks, GENRES, type GenreFilter } from "./api";
-import { useState } from "react";
+import { fetchBooks, GENRES, type Book, type GenreFilter } from "./api";
+import { useMemo, useState } from "react";
 
-// **2 · Keys are the cache's identity.** _Read:_ Query Keys, Important Defaults.
-// Add a genre `<select>` (_All genres_ plus the six in `GENRES`). Make `fetchBooks` take the
-// genre (send no `genre` param for _All_, and build the URL with `URLSearchParams`). Put the genre
-// in the key.
-// **Done when:** _Fantasy_ shows `7 books`. Clear the log, then go _Fantasy_ → _History_ →
-// _Fantasy_: the log shows **exactly one** `GET /api/books?genre=Fantasy`. Write one sentence in a
-// comment: why no second request?
+// **3 · Derived data: no state, no effect.** _Read:_ nothing new. This is React: compute during
+// render.
+// Add a sort `<select>` (_Title (A–Z)_, _Year (oldest first)_) and an _Available only_ checkbox.
+// The visible rows are **computed** from `data`: no `useState` holding rows, no `useEffect`, and
+// `data` is never mutated (`.sort()` sorts in place, so copy first or use `toSorted`).
+// **Done when:** _Year (oldest first)_ under _All genres_ puts
+// `Beowulf · Unknown · 975 · Classics · 1 available` first and `C# in Depth` last. _Available
+// only_ shows `31 books`. Searching `Catalog.tsx` for `useEffect` finds nothing.
 
 type GenreSelectProps = {
   selectedGenre: GenreFilter;
@@ -34,14 +35,68 @@ export function GenreSelect({ selectedGenre, onChange }: GenreSelectProps) {
   );
 }
 
+type SortOptions = "title" | "year";
+
+type SortListProps = {
+  sortBy: SortOptions;
+  available: boolean;
+  onChange: (option: SortOptions) => void;
+  onToggle: (flag: boolean) => void;
+};
+
+export function SortList({
+  sortBy,
+  onChange,
+  available,
+  onToggle,
+}: SortListProps) {
+  return (
+    <div>
+      <select
+        onChange={(e) => onChange(e.target.value as SortOptions)}
+        value={sortBy}
+      >
+        <option value="title">{`Title (A–Z)`}</option>
+        <option value="year">{`Year (oldest first)`}</option>
+      </select>
+
+      <label htmlFor="available">Show available</label>
+      <input
+        id="available"
+        type="checkbox"
+        checked={available}
+        onChange={() => onToggle(!available)}
+      />
+    </div>
+  );
+}
+
 export function Catalog() {
   const [genre, setGenre] = useState<GenreFilter>("all");
+  const [sortBy, setSortBy] = useState<SortOptions>("title");
+  const [available, setAvailable] = useState(false);
 
   /* Stale time is set to 60 seconds, any genre request coming inside those 60 seconds wont trigger a refetch if the data is there */
   const { data, isPending, refetch, isError } = useQuery({
     queryKey: ["books", genre],
     queryFn: () => fetchBooks(genre),
   });
+
+  const filteredData = useMemo((): Book[] => {
+    let results: Book[] = data || [];
+
+    if (available) {
+      results = results.filter((book) => book.available);
+    }
+
+    return [...results].sort((a, b) => {
+      if (sortBy === "title") {
+        return a.title.localeCompare(b.title);
+      }
+
+      return a.year - b.year;
+    });
+  }, [data, sortBy, available]);
 
   if (isPending) {
     return <p>Loading…</p>;
@@ -61,9 +116,15 @@ export function Catalog() {
     <div>
       <button onClick={() => refetch()}>Refetch</button>
       <GenreSelect onChange={setGenre} selectedGenre={genre} />
-      <p>{data.length} books</p>
+      <SortList
+        sortBy={sortBy}
+        onChange={setSortBy}
+        available={available}
+        onToggle={setAvailable}
+      />
+      <p>{filteredData.length} books</p>
       <ul>
-        {data.map(({ id, title, author, year, genre, available }) => (
+        {filteredData.map(({ id, title, author, year, genre, available }) => (
           <li
             key={id}
           >{`${title} · ${author} · ${year} · ${genre} · ${available} available`}</li>
