@@ -17,33 +17,23 @@ keywords for this listing if it goes ahead): `career/private/[2026v1.07] - Ninja
 **Every session opens with (his ask, 12-03), ~8 min, before new material:**
 - Cold retest, 5 min, from the misses list; ONE question per turn, scoped exactly (his ask 12-09:
   the memo question said "parent render", then I graded context/own-state as misses). Drop an item
-  after 2 clean cold passes on different days. List (passes): index-key mechanism (1; 12-09 partial:
-  had the shift, but said the typed text follows the data; DOM/state stays with the position); rebase:
-  new parent -> new hash, main untouched, teammate's old commits diverge, plain pull duplicates
-  (0; 12-09 had only "new hash"); staleTime vs gcTime (0; 12-09: said stale data is refetched
-  "instead of" used; misses stale-shown-at-once + background refetch, same as drill 2; gcTime right,
-  but blurred it with staleness); what memo can't block: context, own state (0, new 12-09); key change
-  = remount not re-render (0, new 12-09). Dropped 12-09: fetch why (2), memo/Object.is (2).
-  Earlier drops: useEffect after paint, `==`.
-- His "why change" answer out loud, cold. 12-15 HIS CALL: main answers "why change jobs", no
-  manager-vs-IC frame (resume says Lead SWE); the "choice, knowing the cost" line moves to a follow-up
-  for "moving away from leading?". Draft v2 in `career/private/2026-12-03-reasons-for-change.md`.
-  v2 (career recap) rejected by him as not direct. Beats now (v3, 3 sentences): 7 yrs, not stretching
-  me -> drifted to coordinating -> want hands-on, get better -> why-here line. No recap of years.
-  12-15 (old version): had 3 of 4 beats; no 7 yrs, hedged "three or so, four".
+  after 2 clean cold passes on different days. List (passes): rebase: main untouched, teammate's
+  old commits diverge, plain pull duplicates (0; 12-15 had replay + new hashes only); staleTime vs gcTime
+  (1, 12-15 scenario clean; definitions still wrong, see LR-0026); what memo can't block: context, own
+  state (0; untested 12-15, I leaked it in the list); key change = remount (0; same). NEW 12-15 (LR-0026):
+  what starts a fetch (trigger, not staleness); why `q=d` aborted (observer left the key); same entry
+  (exact hash) vs filter match (prefix/subset). Dropped 12-15: index-key (2). Never list answers next to topics.
+- His "why change" answer out loud, cold. 12-15 v3, his words, in `career/private/2026-12-03-reasons-for-change.md`
+  (bottom). Check: 7+ yrs at VEERUM, proud of what I built -> role changed (stand-ups, releases, day-to-day
+  management) -> away from hands-on, stopped learning -> building is where I'm most impactful, want hands-on
+  -> one why-here line. Must NOT say: "new challenges/opportunities", "nothing exciting to work on",
+  "stopped being challenged" (flight-risk signals). "Choice, knowing the cost" only if asked about leading.
 
 **Prep plan, in loop order** (recruiter -> manager live code -> 2 devs debug -> VP). One per session.
 Done: 2 reasons for change (FINAL v1 12-03). 2b Platform brief is moot (role discarded 12-15).
 Re-weighted 12-15 for UI Architecture: items 5, 6, 8 are now core, not talk-level. Drill notes 1-4 in `HISTORY.md`, "2026-12-09".
-3. **Next: `exercises/0013-query-drills` drill 5 (cancellation: `signal` into fetch). Not started;
-   paused 12-09 at his request.** Then drill 6; I check each against its "Done when"; grade with
-   `grade-exercise` at the end. Recurring drill gap: "the key is the cache entry's identity; the
-   component reads only its current key's entry" (needed prompting in drills 2 and 4).
-   12-09 taught from the mechanism: index-key (instances matched by key; props move, state/DOM stays)
-   and rebase (new parent -> new hash; merge vs rebase; shared = someone has your commits, incl. epic
-   branch, stacked branches, squash-merge). Both retest cold. Open check he skipped: controlled inputs
-   (`value={item.text}`) + index keys, wrong row? (No: value from props; focus/own state still wrong.)
-3b. Then **Exercise A = `exercises/0014-book-catalog`**: 60 min, no AI, 8 chained bugs (fetch
+3. ~~0013 query drills~~ done 12-15, 6/6 code, mechanism gap -> LR-0026 (`exercises/0013-query-drills/EVALUATION.md`).
+3b. **Next: Exercise A = `exercises/0014-book-catalog`**: 60 min, no AI, 8 chained bugs (fetch
    URL/body, encoding, derived rows via effect + in-place sort, string comparator, stale search
    deps, debounce, race, searching state). Built + verified red/green, light+dark, 12-03.
 4. Exercise B: edit/add with React Hook Form + useMutation + invalidateQueries (timed out here
@@ -56,11 +46,7 @@ Re-weighted 12-15 for UI Architecture: items 5, 6, 8 are now core, not talk-leve
    expansion and RTL, logical CSS properties, container vs media queries.
 7. VP round: 5 stories out loud with results, Director line, Claude Code answer. "Lead
    cross-team initiatives" is in the listing: have one story for it.
-7b. Own-work deep dive; he re-reads his own code first (never taught from VEERUM code), explains,
-   I probe: MCP assistant (60 s answer in Geomagical debrief), PDF viewer (react-pdf + canvas,
-   why canvas), TTI refactor (what changed), AI Playwright skill, 360° viewer (krpano hotspots,
-   `spheretoscreen` or own math), shadcn library (design-system angle now), advanced search, his
-   Node/Express endpoint work. Can't explain in 2 min -> reword.
+7b. Own-work deep dive (project list in `HISTORY.md`, "2026-12-15"). Can't explain in 2 min -> reword.
 8. AI-assisted exercise with CLAUDE.md + a hook (so he has used hooks). **Core: listing asks him to
    shape team AI use (shared repo rules, tests, review).** Also front-end perf (load, CWV, profiling).
 9. Refreshers: Playwright POM, testing philosophy (what to test, by role, not implementation).
@@ -86,12 +72,12 @@ the debrief himself (his rule, 10-16).
 - Reads the effect `ignore` flag as noise; no model of when cleanup runs (LR-0021).
 - Knows complexity in the abstract, not applied to his own JS (`reduce`+spread) (LR-0020).
 - Recalls what a tool does, omits when it fails (lesson 7, 10-17); security rules without their attacks (LR-0024).
-- Mechanisms decay between sessions: 12-03 repeated old misses (memo Object.is 10-17, `==` 10-16,
-  useEffect vs paint x3). Hence the cold-retest opener. Placement holds under a clock (LR-0013).
+- Mechanisms decay between sessions (12-03 repeated old misses). Hence the cold-retest opener. Placement holds under a clock (LR-0013).
 - Finishes what he starts, but starts too few things (LR-0010). Protocol in `build-exercise`.
 - A constraint he states doesn't carry into later design decisions (LR-0007).
 - Scenario-phrased requirements don't become tasks; he doesn't ask when stuck (LR-0009, LR-0013).
-- Skims prompts and drops stated setup (11-28, his words: "quick reading"). Have him restate the setup first.
+- Skims prompts and drops stated setup (11-28, his words: "quick reading"; again 12-15 drill 6, 3 items). Have him restate the setup first.
+- TanStack: working code, wrong cause: staleness "triggers" fetches, newer requests "cancel" older; no observer model (LR-0026).
 - No model of microtask ordering vs effects; a smooth rewrite isn't a checked one (LR-0011).
 - TypeScript strong, generics a miss (Q14). React 19 knowledge current.
 - Material read once, without application, falls out within 24 h (LR-0017).

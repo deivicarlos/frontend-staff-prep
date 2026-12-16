@@ -420,3 +420,20 @@ Each answer partial or with a factual error; every teach-back fixed it.
    committed 12-04 (teach-back: fetch is triggered by a subscriber/refetch/invalidation on a stale
    entry, not staleness alone; data persists through a failed refetch, so `isError` before data).
    Drills 3-6 one by one; I check each against its "Done when". Grade with `grade-exercise` at the end.
+
+
+## 2026-12-15: NinjaOne target switch, why-change v3, 0013 finished
+
+- Platform & Asset Mgmt discarded (manager wants US-based). New target: Senior UI SWE, UI Architecture
+  (listing in career/private/2026-12-15-ninjaone-ui-architecture-listing.md). Java item dropped.
+- Retest: staleTime/gcTime scenario pass (defs wrong), index-key clean (dropped, 2 passes), rebase partial.
+  memo/key-change not tested: I printed the answers in the opener list.
+- Why change: v2 career recap rejected by him (not direct); v3 his words, cuts flight-risk phrases.
+- 0013 drills 5-6 done; graded 6/6 code, mechanism gap LR-0026. Taught key hashing vs filter matching,
+  object keys, key factories.
+- Moved from STATE, prep item 7b detail:
+  7b. Own-work deep dive; he re-reads his own code first (never taught from VEERUM code), explains,
+   I probe: MCP assistant (60 s answer in Geomagical debrief), PDF viewer (react-pdf + canvas,
+   why canvas), TTI refactor (what changed), AI Playwright skill, 360° viewer (krpano hotspots,
+   `spheretoscreen` or own math), shadcn library (design-system angle now), advanced search, his
+   Node/Express endpoint work. Can't explain in 2 min -> reword.

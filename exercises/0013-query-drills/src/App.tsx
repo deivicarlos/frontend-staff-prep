@@ -1,5 +1,5 @@
 import { useSyncExternalStore } from "react";
-import { Catalog } from "./Catalog";
+import { Catalog } from "./components/Catalog";
 import { log, outageSwitch } from "./server";
 
 export default function App() {
@@ -37,14 +37,18 @@ function RequestLog() {
       {entries.length === 0 && <p className="muted">none yet</p>}
       <ol>
         {entries.map((e) => (
-          <li key={e.n} className={`result-${String(e.result).replace(" ", "-")}`}>
+          <li
+            key={e.n}
+            className={`result-${String(e.result).replace(" ", "-")}`}
+          >
             <code>#{e.n}</code>
             <code className="req">
               {e.method} {e.path}
             </code>
             <span className="result">{e.result}</span>
             <span className="time">
-              {e.startedAt.toFixed(2)}s{e.endedAt !== undefined && ` → ${e.endedAt.toFixed(2)}s`}
+              {e.startedAt.toFixed(2)}s
+              {e.endedAt !== undefined && ` → ${e.endedAt.toFixed(2)}s`}
             </span>
           </li>
         ))}

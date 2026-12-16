@@ -9,6 +9,7 @@ export type GenreFilter = "all" | Genre;
 export async function fetchBooks(
   query: string,
   genre: GenreFilter,
+  signal?: AbortSignal,
 ): Promise<Book[]> {
   const urlParams = new URLSearchParams();
 
@@ -23,7 +24,7 @@ export async function fetchBooks(
   const queryStrings = urlParams.toString();
   const url = queryStrings ? `/api/books?${queryStrings}` : "/api/books";
 
-  const response = await fetch(url);
+  const response = await fetch(url, { signal });
 
   if (!response.ok)
     throw new Error(`GET /api/books failed: ${response.status}`);
@@ -33,5 +34,15 @@ export async function fetchBooks(
 
 // Drill 6: POST /api/books/:id/borrow.
 export async function borrowBook(id: string): Promise<Book> {
-  throw new Error(`not written yet: ${id}`);
+  const URL = `/api/books/${id}/borrow`;
+
+  const response = await fetch(URL, {
+    method: "POST",
+  });
+
+  if (!response.ok) {
+    throw new Error(`POST ${URL} failed: ${response.status}`);
+  }
+
+  return response.json();
 }
