@@ -15,6 +15,13 @@ Same root as the drill 2 and 4 prompts: no model of the **observer** (a mounted 
 one key's entry). Interview risk: React Query is a core listing item; "stale data refetches itself" is a
 tell.
 
+## Revised 12-15 after his pushback
+
+Finding 1 is **wording, not model**: he says "stale data is refetched" meaning "when a component
+requests it"; he knows no timer runs, and argued it from gcTime. Open: whether "requested" includes a
+re-render reading `data` (it doesn't; only a new observer: mount or key change). Interview risk stays:
+the short phrasing sounds time-driven, so say "refetched on mount if stale". Finding 2 stands.
+
 ## What to do
 
 - Retest cold, one per opener: (a) "what starts a fetch?", (b) "why was `q=d` aborted when nothing

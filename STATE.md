@@ -21,7 +21,7 @@ keywords for this listing if it goes ahead): `career/private/[2026v1.07] - Ninja
   old commits diverge, plain pull duplicates (0; 12-15 had replay + new hashes only); staleTime vs gcTime
   (1, 12-15 scenario clean; definitions still wrong, see LR-0026); what memo can't block: context, own
   state (0; untested 12-15, I leaked it in the list); key change = remount (0; same). NEW 12-15 (LR-0026):
-  what starts a fetch (trigger, not staleness); why `q=d` aborted (observer left the key); same entry
+  re-render vs mount: does reading stale `data` fetch? (no); why `q=d` aborted (observer left the key); same entry
   (exact hash) vs filter match (prefix/subset). Dropped 12-15: index-key (2). Never list answers next to topics.
 - His "why change" answer out loud, cold. 12-15 v3, his words, in `career/private/2026-12-03-reasons-for-change.md`
   (bottom). Check: 7+ yrs at VEERUM, proud of what I built -> role changed (stand-ups, releases, day-to-day
@@ -77,7 +77,7 @@ the debrief himself (his rule, 10-16).
 - A constraint he states doesn't carry into later design decisions (LR-0007).
 - Scenario-phrased requirements don't become tasks; he doesn't ask when stuck (LR-0009, LR-0013).
 - Skims prompts and drops stated setup (11-28, his words: "quick reading"; again 12-15 drill 6, 3 items). Have him restate the setup first.
-- TanStack: working code, wrong cause: staleness "triggers" fetches, newer requests "cancel" older; no observer model (LR-0026).
+- TanStack: working code, wrong cause: newer requests "cancel" older; no observer model. Says "stale refetches" meaning on mount (wording, LR-0026).
 - No model of microtask ordering vs effects; a smooth rewrite isn't a checked one (LR-0011).
 - TypeScript strong, generics a miss (Q14). React 19 knowledge current.
 - Material read once, without application, falls out within 24 h (LR-0017).
