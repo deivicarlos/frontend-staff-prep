@@ -1,6 +1,6 @@
 # State
 
-_Updated 2026-12-15. Plan re-set 2026-09-24 ([LR-0012](learning-records/0012-reweight-to-what-screens-grade.md));
+_Updated 2026-12-16. Plan re-set 2026-09-24 ([LR-0012](learning-records/0012-reweight-to-what-screens-grade.md));
 decisions in `MISSION.md` and `career/CAREER.md`. Scores and closed items: `HISTORY.md`._
 
 ## Now: NinjaOne UI Architecture role (new target 12-15), top priority
@@ -9,7 +9,8 @@ decisions in `MISSION.md` and `career/CAREER.md`. Scores and closed items: `HIST
 Engineer, UI Architecture team** (posted 12-15): cross-cutting design system, perf, a11y, i18n,
 web app framework, and shaping the team's AI-tool use (repo context/rules, tests, review). Listing:
 `career/private/2026-12-15-ninjaone-ui-architecture-listing.md`. Same US-only + no-sponsorship
-wording as the dropped role: **friend asks the manager 12-16; Canada eligibility is question one.**
+wording as the dropped role, but **12-16: friend reached the manager: 2 openings, one US-based, one
+can be Canadian. Friend referred him; waiting on a response.** Not known: hire type (contractor/EOR/entity).
 First loop (Dec 2025, failed at VP): `career/private/2025-12-ninjaone-first-loop.md`. Stories:
 `career/private/2026-12-02-ninjaone-stories.md`. Resume v1.07 (written for Platform; re-tune
 keywords for this listing if it goes ahead): `career/private/[2026v1.07] - NinjaOne - DEV.md`.
