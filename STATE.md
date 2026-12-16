@@ -25,10 +25,12 @@ keywords for this listing if it goes ahead): `career/private/[2026v1.07] - Ninja
   but blurred it with staleness); what memo can't block: context, own state (0, new 12-09); key change
   = remount not re-render (0, new 12-09). Dropped 12-09: fetch why (2), memo/Object.is (2).
   Earlier drops: useEffect after paint, `==`.
-- His "why change" answer out loud, cold. 12-09 HIS CALL: main is company-agnostic; "why here" is
-  separate, researched per company (have 2 sentences ready for the NinjaOne VP). Check 4 beats: 7 yrs,
-  last 3 leading -> pulled from code, stopped getting better -> game vs sideline -> chose IC knowing
-  the cost. 12-09: had beats 3+4; opened "looking for new opportunities" (generic again).
+- His "why change" answer out loud, cold. 12-15 HIS CALL: main answers "why change jobs", no
+  manager-vs-IC frame (resume says Lead SWE); the "choice, knowing the cost" line moves to a follow-up
+  for "moving away from leading?". Draft v2 in `career/private/2026-12-03-reasons-for-change.md`.
+  Beats: 10+ yrs, 8 React, 7 at VEERUM -> lead side grew, coding shrank, stopped getting better ->
+  game vs sideline -> want hands-on, strong team, bigger scale. "Why here" separate, per company.
+  12-15 (old version): had 3 of 4 beats; no 7 yrs, hedged "three or so, four".
 
 **Prep plan, in loop order** (recruiter -> manager live code -> 2 devs debug -> VP). One per session.
 Done: 2 reasons for change (FINAL v1 12-03). 2b Platform brief is moot (role discarded 12-15).
