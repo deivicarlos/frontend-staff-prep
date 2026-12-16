@@ -28,8 +28,8 @@ keywords for this listing if it goes ahead): `career/private/[2026v1.07] - Ninja
 - His "why change" answer out loud, cold. 12-15 HIS CALL: main answers "why change jobs", no
   manager-vs-IC frame (resume says Lead SWE); the "choice, knowing the cost" line moves to a follow-up
   for "moving away from leading?". Draft v2 in `career/private/2026-12-03-reasons-for-change.md`.
-  Beats: 10+ yrs, 8 React, 7 at VEERUM -> lead side grew, coding shrank, stopped getting better ->
-  game vs sideline -> want hands-on, strong team, bigger scale. "Why here" separate, per company.
+  v2 (career recap) rejected by him as not direct. Beats now (v3, 3 sentences): 7 yrs, not stretching
+  me -> drifted to coordinating -> want hands-on, get better -> why-here line. No recap of years.
   12-15 (old version): had 3 of 4 beats; no 7 yrs, hedged "three or so, four".
 
 **Prep plan, in loop order** (recruiter -> manager live code -> 2 devs debug -> VP). One per session.
