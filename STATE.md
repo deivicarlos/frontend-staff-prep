@@ -12,8 +12,7 @@ web app framework, and shaping the team's AI-tool use (repo context/rules, tests
 wording as the dropped role, but **12-16: friend reached the manager: 2 openings, one US-based, one
 can be Canadian. Friend referred him; waiting on a response.** Not known: hire type (contractor/EOR/entity).
 First loop (Dec 2025, failed at VP): `career/private/2025-12-ninjaone-first-loop.md`. Stories:
-`career/private/2026-12-02-ninjaone-stories.md`. Resume v1.07 (written for Platform; re-tune
-keywords for this listing if it goes ahead): `career/private/[2026v1.07] - NinjaOne - DEV.md`.
+`career/private/2026-12-02-ninjaone-stories.md`. Resume v1.07 (written for Platform, **sent as is for this role 12-16**; don't resend, cover the gaps out loud): `career/private/[2026v1.07] - NinjaOne - DEV.md`.
 
 **Every session opens with (his ask, 12-03), ~8 min, before new material:**
 - Cold retest, 5 min, from the misses list; ONE question per turn, scoped exactly (his ask 12-09:
