@@ -30,7 +30,9 @@ First loop (Dec 2025, failed at VP): `career/private/2025-12-ninjaone-first-loop
   (bottom). Check: 7+ yrs at VEERUM, proud of what I built -> role changed (stand-ups, releases, day-to-day
   management) -> away from hands-on, stopped learning -> building is where I'm most impactful, want hands-on
   -> one why-here line. Must NOT say: "new challenges/opportunities", "nothing exciting to work on",
-  "stopped being challenged" (flight-risk signals). "Choice, knowing the cost" only if asked about leading.
+  "stopped being challenged" (flight-risk signals). "Choice, knowing the cost" only if asked about leading. 12-18 cold: main answer passed (no banned
+  phrases) but no concrete "what changed"; why-here rambled ~half the answer, said "thousands", "Ninja",
+  "keep learning" 3x. Target why-here: one sentence, scale (about 40,000 orgs) + friend's word on the team.
 
 **Prep plan, in loop order** (recruiter -> manager live code -> 2 devs debug -> VP). One per session.
 Done: 2 reasons for change (FINAL v1 12-03). 2b Platform brief is moot (role discarded 12-15).
