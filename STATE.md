@@ -12,10 +12,9 @@ web app framework, and shaping the team's AI-tool use (repo context/rules, tests
 wording as the dropped role, but **12-16: friend reached the manager: 2 openings, one US-based, one
 can be Canadian. Friend referred him.** **12-18: recruiter (Traci Martin, Principal Technical Recruiter)
 invited him to a Zoom screen, cameras on, no blurred/virtual background; he sent availability, date TBD.**
-Last time the recruiter screen had tech basics (virtual DOM, rebase, == vs ===). **Next session = screen
-prep:** rebase cold, why-change v3, why-NinjaOne line, comp (ask hire type + currency FIRST; then "upper part of
+Last time the recruiter screen had tech basics (virtual DOM, rebase, == vs ===). **Screen prep, done 12-18 (re-run main+why-here out loud before the call):** rebase cold, why-change v3, why-NinjaOne line, comp (ask hire type + currency FIRST; then "upper part of
 the posted range"; CAD 185k is only ~bottom of their USD band, don't anchor on it; floor CAD 180k; 12-18 he
-assumed contract, led with 401k/insurance costs; argue experience, cost math only if contractor), Director line (12-18 cold: honest, no defensiveness; fix: say "officially Director of Software Automation" first), 2 questions for her. Not known: hire type (contractor/EOR/entity).
+assumed contract, led with 401k/insurance costs; argue experience, cost math only if contractor), Director line (12-18 cold: honest, no defensiveness; fix: say "officially Director of Software Automation" first), questions for her: hire type/currency, team size, the rounds after this, what the team owns + first 6 months, hours/time zone, onsite needed? **Next session: 0014 (3b).** Not known: hire type (contractor/EOR/entity).
 First loop (Dec 2025, failed at VP): `career/private/2025-12-ninjaone-first-loop.md`. Stories:
 `career/private/2026-12-02-ninjaone-stories.md`. Resume v1.07 (written for Platform, **sent as is for this role 12-16**; don't resend, cover the gaps out loud): `career/private/[2026v1.07] - NinjaOne - DEV.md`.
 
