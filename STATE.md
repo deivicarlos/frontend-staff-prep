@@ -21,8 +21,7 @@ First loop (Dec 2025, failed at VP): `career/private/2025-12-ninjaone-first-loop
 **Every session opens with (his ask, 12-03), ~8 min, before new material:**
 - Cold retest, 5 min, from the misses list; ONE question per turn, scoped exactly (his ask 12-09:
   the memo question said "parent render", then I graded context/own-state as misses). Drop an item
-  after 2 clean cold passes on different days. List (passes): rebase: main untouched, teammate's
-  old commits diverge, plain pull duplicates (main-untouched + replay: 1, clean 12-18; diverge/pull-duplicates part: 0, 12-18 said "conflicts from new hashes"; real: plain pull refuses (fatal, divergent), merge pull = feat A/B twice, no conflict; conflicts come from content, never hashes); staleTime vs gcTime
+  after 2 clean cold passes on different days. List (passes): rebase at recruiter depth (his call 12-18: screen won't go deep): replay on top of main, new hashes, linear, main untouched, only on your own branch (1, 12-18; pull-duplicates mechanism explained 12-18, out of scope); staleTime vs gcTime
   (1, 12-15 scenario clean; definitions still wrong, see LR-0026); what memo can't block: context, own
   state (0; untested 12-15, I leaked it in the list); key change = remount (0; same). NEW 12-15 (LR-0026):
   re-render vs mount: does reading stale `data` fetch? (no); why `q=d` aborted (observer left the key); same entry
