@@ -13,8 +13,9 @@ wording as the dropped role, but **12-16: friend reached the manager: 2 openings
 can be Canadian. Friend referred him.** **12-18: recruiter (Traci Martin, Principal Technical Recruiter)
 invited him to a Zoom screen, cameras on, no blurred/virtual background; he sent availability, date TBD.**
 Last time the recruiter screen had tech basics (virtual DOM, rebase, == vs ===). **Next session = screen
-prep:** rebase cold, why-change v3, why-NinjaOne line, comp (CAD 185k ask, 180k floor, ask hire type
-first), Director line, 2 questions for her. Not known: hire type (contractor/EOR/entity).
+prep:** rebase cold, why-change v3, why-NinjaOne line, comp (ask hire type + currency FIRST; then "upper part of
+the posted range"; CAD 185k is only ~bottom of their USD band, don't anchor on it; floor CAD 180k; 12-18 he
+assumed contract, led with 401k/insurance costs; argue experience, cost math only if contractor), Director line, 2 questions for her. Not known: hire type (contractor/EOR/entity).
 First loop (Dec 2025, failed at VP): `career/private/2025-12-ninjaone-first-loop.md`. Stories:
 `career/private/2026-12-02-ninjaone-stories.md`. Resume v1.07 (written for Platform, **sent as is for this role 12-16**; don't resend, cover the gaps out loud): `career/private/[2026v1.07] - NinjaOne - DEV.md`.
 
