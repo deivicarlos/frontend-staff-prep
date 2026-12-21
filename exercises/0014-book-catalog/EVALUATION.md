@@ -42,4 +42,7 @@ weren't retrieved. See LR-0026 addendum.
 - 8: `keepPreviousData` + `isFetching` next to the box. Browser: 42 rows stay with `Searching…` until the `d` answer, then it's gone.
 - Still open: cache sorted in place; no `isError`; the Loading state was removed entirely, so the first 400 ms show
   "0 books / No books match." (browser, +150 ms); `Results` declared inside the render.
+- 12-20 later: `useDebounce` reviewed, correct (immediate first value, timer cleared on change and unmount). Title sort copies;
+  **year sort still `res.sort` in place**. `isError` message added, but it renders alongside "0 books / No books match."
+  (browser, outage on). His dev server on 5173 was serving stale code; checked on a fresh one.
 

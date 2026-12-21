@@ -86,7 +86,7 @@ export function BookCatalog() {
   const [sort, setSort] = useState<SortKey>("title");
   const [onlyAvailable, setOnlyAvailable] = useState(false);
 
-  const { data, isFetching } = useQuery({
+  const { data, isFetching, isError, error } = useQuery({
     queryKey: ["books", { genre, query }],
     queryFn: ({ signal }) => fetchBooks({ genre, q: query }, signal),
     placeholderData: keepPreviousData,
@@ -99,7 +99,7 @@ export function BookCatalog() {
     }
 
     if (sort === "title") {
-      return res.sort((a, b) => a.title.localeCompare(b.title));
+      return [...res].sort((a, b) => a.title.localeCompare(b.title));
     }
 
     return res.sort((a, b) => a.year - b.year);
@@ -124,6 +124,7 @@ export function BookCatalog() {
 
   return (
     <section>
+      {isError && <p>Something happenend! Please try again. {error.message}</p>}
       <div className="controls">
         <input
           type="search"
