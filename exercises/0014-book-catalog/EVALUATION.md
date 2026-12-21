@@ -35,3 +35,11 @@ per his ask 12-20. Browser results matched the code read on all 8.
 The code is right and the explanation is wrong on 3 of 6 passes (2, 7, and 3/4 naming the bug as the fix).
 That's the LR-0026 pattern, now under a clock. Two 0013 techniques (copy before sort, keepPreviousData)
 weren't retrieved. See LR-0026 addendum.
+
+## Post-timer (12-20, not scored): 8/8 in the browser
+
+- 6: `useDebounce(q)` (250 ms, `clearTimeout` in cleanup), debounced term in the key, input bound to raw `q`. Log: one `q=tolkien`. Right placement.
+- 8: `keepPreviousData` + `isFetching` next to the box. Browser: 42 rows stay with `Searching…` until the `d` answer, then it's gone.
+- Still open: cache sorted in place; no `isError`; the Loading state was removed entirely, so the first 400 ms show
+  "0 books / No books match." (browser, +150 ms); `Results` declared inside the render.
+

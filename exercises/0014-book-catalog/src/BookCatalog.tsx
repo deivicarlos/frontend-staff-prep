@@ -63,7 +63,7 @@
 // **7 · The list switches to the wrong books.** A patron types `d`, pauses, then finishes the
 // word. The right books appear, and a moment later the list swaps to other books.
 // **Done when:** with the search empty, type `d`, wait about one second, then type `une`. The
-// list ends on exactly two rows, `Dune` and `Dune Messiah`, and once they appear it doesn't change
+// list ends on exactly two rows, `Dune` and `Dune Messiah`, and once they appear it doesn't changebuilsd
 // again, even after the log shows nothing *in flight*.
 
 // **8 · No sign that a search is running.** A slow search looks the same as a search that found
@@ -75,18 +75,20 @@
 import { useMemo, useState } from "react";
 import { keepPreviousData, useQuery } from "@tanstack/react-query";
 import { fetchBooks, GENRES, type Book, type GenreFilter } from "./api";
+import { useDebounce } from "./hooks/useDebounce";
 
 type SortKey = "title" | "year";
 
 export function BookCatalog() {
   const [genre, setGenre] = useState<GenreFilter>("all");
   const [q, setQ] = useState("");
+  const query = useDebounce(q);
   const [sort, setSort] = useState<SortKey>("title");
   const [onlyAvailable, setOnlyAvailable] = useState(false);
 
-  const { data, isPending } = useQuery({
-    queryKey: ["books", { genre, q }],
-    queryFn: ({ signal }) => fetchBooks({ genre, q }, signal),
+  const { data, isFetching } = useQuery({
+    queryKey: ["books", { genre, query }],
+    queryFn: ({ signal }) => fetchBooks({ genre, q: query }, signal),
     placeholderData: keepPreviousData,
   });
 
@@ -130,6 +132,7 @@ export function BookCatalog() {
           value={q}
           onChange={(e) => setQ(e.target.value)}
         />
+        {isFetching && <p>{`Searching…`}</p>}
         <select
           aria-label="Genre"
           value={genre}
@@ -160,7 +163,6 @@ export function BookCatalog() {
         </label>
       </div>
 
-      {isPending && <p>{`Loading…`}</p>}
       <Results />
     </section>
   );
