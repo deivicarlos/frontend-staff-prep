@@ -162,8 +162,9 @@ export function BookCatalog() {
           Available only
         </label>
       </div>
-      {isLoading && <p>Loading…</p>}
-      {isError ? (
+      {isLoading ? (
+        <p>Loading…</p>
+      ) : isError ? (
         <p>Something happened! Please try again. {error.message}</p>
       ) : (
         <Results />
