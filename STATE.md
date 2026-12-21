@@ -37,7 +37,7 @@ First loop (Dec 2025, failed at VP): `career/private/2025-12-ninjaone-first-loop
 
 **Prep plan, in loop order** (recruiter -> manager live code -> 2 devs debug -> VP). One per session.
 Done (detail in `HISTORY.md`, "2026-12-20"): items 2, 3 (0013), 3b (0014, 6/8).
-0014 post-timer: 8/8 in browser; left: duplicate error line, no first-load Loading (closed). Open question to
+0014 post-timer: everything fixed, 8/8 in browser, tsc clean (closed 12-20). Open question to
 him: why did the list empty on each new term before keepPreviousData? (new key = new entry, no data yet) Items 5, 6, 8 are core for UI Architecture.
 4. **Next: Exercise B = `exercises/0015-parts-inventory`**, not started (built + verified red/green 12-20, hot reload on; 8 reqs: edit chain, RHF defaults, 422, double-save, add form, 409->setError, deferred+memo lag, virtualization). He writes each fix's cause before moving on. Order by cost (cheapest first), cleanup after the clock. Exercise B: edit/add with React Hook Form + useMutation + invalidateQueries (timed out here
    last time); faster-list answers: debounce, useDeferredValue, virtualization.

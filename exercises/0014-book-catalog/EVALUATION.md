@@ -45,4 +45,7 @@ weren't retrieved. See LR-0026 addendum.
 - 12-20 later: `useDebounce` reviewed, correct (immediate first value, timer cleared on change and unmount). Title sort copies;
   **year sort still `res.sort` in place**. `isError` message added, but it renders alongside "0 books / No books match."
   (browser, outage on). His dev server on 5173 was serving stale code; checked on a fresh one.
+- 12-20 final: all post-timer items fixed and browser-checked: both sorts copy; one loading/error/results branch
+  (first load shows only `Loading…`; error replaces results); `Results` inlined (a row's DOM node survives re-renders:
+  no remount); `tsc -b` clean. 8/8. **Closed.**
 

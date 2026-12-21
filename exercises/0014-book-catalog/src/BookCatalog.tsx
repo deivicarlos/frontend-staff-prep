@@ -63,7 +63,7 @@
 // **7 · The list switches to the wrong books.** A patron types `d`, pauses, then finishes the
 // word. The right books appear, and a moment later the list swaps to other books.
 // **Done when:** with the search empty, type `d`, wait about one second, then type `une`. The
-// list ends on exactly two rows, `Dune` and `Dune Messiah`, and once they appear it doesn't changebuilsd
+// list ends on exactly two rows, `Dune` and `Dune Messiah`, and once they appear it doesn't change
 // again, even after the log shows nothing *in flight*.
 
 // **8 · No sign that a search is running.** A slow search looks the same as a search that found
@@ -104,23 +104,6 @@ export function BookCatalog() {
 
     return [...res].sort((a, b) => a.year - b.year);
   }, [data, sort, onlyAvailable]);
-
-  const Results = () => (
-    <>
-      <p className="count">{filteredResults?.length} books</p>
-      {filteredResults?.length === 0 && (
-        <p className="muted">No books match.</p>
-      )}
-      <ul className="books">
-        {filteredResults?.map((b) => (
-          <li key={b.id} className={b.available === 0 ? "out" : undefined}>
-            <strong>{b.title}</strong> · {b.author} · {b.year} · {b.genre} ·{" "}
-            {b.available} available
-          </li>
-        ))}
-      </ul>
-    </>
-  );
 
   return (
     <section>
@@ -167,7 +150,20 @@ export function BookCatalog() {
       ) : isError ? (
         <p>Something happened! Please try again. {error.message}</p>
       ) : (
-        <Results />
+        <>
+          <p className="count">{filteredResults?.length} books</p>
+          {filteredResults?.length === 0 && (
+            <p className="muted">No books match.</p>
+          )}
+          <ul className="books">
+            {filteredResults?.map((b) => (
+              <li key={b.id} className={b.available === 0 ? "out" : undefined}>
+                <strong>{b.title}</strong> · {b.author} · {b.year} · {b.genre} ·{" "}
+                {b.available} available
+              </li>
+            ))}
+          </ul>
+        </>
       )}
     </section>
   );
