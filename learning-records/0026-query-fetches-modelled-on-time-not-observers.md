@@ -27,3 +27,11 @@ the short phrasing sounds time-driven, so say "refetched on mount if stale". Fin
 - Retest cold, one per opener: (a) "what starts a fetch?", (b) "why was `q=d` aborted when nothing
   unmounted?", (c) "same entry vs filter match".
 - Exercise B (mutation + RHF) reuses this: ask for the observer explanation of every refetch in its log.
+
+## Addendum 12-20: 0014 under a clock (6/8)
+
+Working code, wrong buzzer cause on 3 of 6 passes: encoding fix credited to "q in the key"; race fix
+credited to the abort signal (real cause: one cache entry per key); "sorted cached results" written as the
+fix for 3/4 when it is the cache-mutation bug. Two 0013 techniques not retrieved under the clock:
+`[...arr].sort` (drill 3) and `keepPreviousData` + `isFetching` (drill 4). Next: in Exercise B, make
+him write the cause of each fix before moving on, and check it against the log.

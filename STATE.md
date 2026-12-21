@@ -1,6 +1,6 @@
 # State
 
-_Updated 2026-12-18. Plan re-set 2026-09-24 ([LR-0012](learning-records/0012-reweight-to-what-screens-grade.md));
+_Updated 2026-12-20. Plan re-set 2026-09-24 ([LR-0012](learning-records/0012-reweight-to-what-screens-grade.md));
 decisions in `MISSION.md` and `career/CAREER.md`. Scores and closed items: `HISTORY.md`._
 
 ## Now: NinjaOne UI Architecture role (new target 12-15), top priority
@@ -14,7 +14,7 @@ can be Canadian. Friend referred him.** **12-18: recruiter (Traci Martin, Princi
 invited him to a Zoom screen, cameras on, no blurred/virtual background; he sent availability, date TBD.**
 Last time the recruiter screen had tech basics (virtual DOM, rebase, == vs ===). **Screen prep, done 12-18 (re-run main+why-here out loud before the call):** rebase cold, why-change v3, why-NinjaOne line, comp (ask hire type + currency FIRST; then "upper part of
 the posted range"; CAD 185k is only ~bottom of their USD band, don't anchor on it; floor CAD 180k; 12-18 he
-assumed contract, led with 401k/insurance costs; argue experience, cost math only if contractor), Director line (12-18 cold: honest, no defensiveness; fix: say "officially Director of Software Automation" first), questions for her (his cut 12-18): hire type (EOR/contractor), team size, what the manager wants most in this hire. Team scope + hours -> hiring manager. **Paid in USD (he confirmed 12-18).** Product question: he picks one hook from `career/private/2026-12-18-ninjaone-research.md` (Katana AI/MCP strongest), I check it. **Next session: 0014 (3b).** Not known: hire type (contractor/EOR). Pay is USD.
+assumed contract, led with 401k/insurance costs; argue experience, cost math only if contractor), Director line (12-18 cold: honest, no defensiveness; fix: say "officially Director of Software Automation" first), questions for her (his cut 12-18): hire type (EOR/contractor), team size, what the manager wants most in this hire. Team scope + hours -> hiring manager. **Paid in USD (he confirmed 12-18).** Product question: he picks one hook from `career/private/2026-12-18-ninjaone-research.md` (Katana AI/MCP strongest), I check it. **Next session: Exercise B (item 4).** Not known: hire type (contractor/EOR). Pay is USD.
 First loop (Dec 2025, failed at VP): `career/private/2025-12-ninjaone-first-loop.md`. Stories:
 `career/private/2026-12-02-ninjaone-stories.md`. Resume v1.07 (written for Platform, **sent as is for this role 12-16**; don't resend, cover the gaps out loud): `career/private/[2026v1.07] - NinjaOne - DEV.md`.
 
@@ -22,8 +22,9 @@ First loop (Dec 2025, failed at VP): `career/private/2025-12-ninjaone-first-loop
 - Cold retest, 5 min, from the misses list; ONE question per turn, scoped exactly (his ask 12-09:
   the memo question said "parent render", then I graded context/own-state as misses). Drop an item
   after 2 clean cold passes on different days. List (passes): rebase at recruiter depth (his call 12-18: screen won't go deep): replay on top of main, new hashes, linear, main untouched, only on your own branch (1, 12-18; pull-duplicates mechanism explained 12-18, out of scope); staleTime vs gcTime
-  (1, 12-15 scenario clean; definitions still wrong, see LR-0026); what memo can't block: context, own
-  state (0; untested 12-15, I leaked it in the list); key change = remount (0; same). NEW 12-15 (LR-0026):
+  (1, 12-15 scenario clean; definitions wrong again 12-20: gcTime missing "only once inactive"); when does a
+  memo component still re-render (0; 12-20 my question was mis-scoped, withdrawn; re-ask NEUTRAL: "when does
+  a React.memo component still re-render?", want both halves); key change = remount (1, 12-20; say cleanup then setup). NEW 12-15 (LR-0026):
   re-render vs mount: does reading stale `data` fetch? (no); why `q=d` aborted (observer left the key); same entry
   (exact hash) vs filter match (prefix/subset). Dropped 12-15: index-key (2). Never list answers next to topics.
 - His "why change" answer out loud, cold. 12-15 v3, his words, in `career/private/2026-12-03-reasons-for-change.md`
@@ -33,15 +34,15 @@ First loop (Dec 2025, failed at VP): `career/private/2025-12-ninjaone-first-loop
   "stopped being challenged" (flight-risk signals). "Choice, knowing the cost" only if asked about leading. 12-18 cold: main answer passed (no banned
   phrases) but no concrete "what changed"; why-here rambled ~half the answer, said "thousands", "Ninja",
   "keep learning" 3x. Target why-here: scale + friend's word on the team. His call 12-18: says "thousands", never a number (don't re-raise).
+  12-20: main passed with concrete change (stand-ups, releases); why-here still ~half, "keep" x5. Gave him a 2-sentence why-here.
 
 **Prep plan, in loop order** (recruiter -> manager live code -> 2 devs debug -> VP). One per session.
 Done: 2 reasons for change (FINAL v1 12-03). 2b Platform brief is moot (role discarded 12-15).
 Re-weighted 12-15 for UI Architecture: items 5, 6, 8 are now core, not talk-level. Drill notes 1-4 in `HISTORY.md`, "2026-12-09".
 3. ~~0013 query drills~~ done 12-15, 6/6 code, mechanism gap -> LR-0026 (`exercises/0013-query-drills/EVALUATION.md`).
-3b. **Next: Exercise A = `exercises/0014-book-catalog`**: 60 min, no AI, 8 chained bugs (fetch
-   URL/body, encoding, derived rows via effect + in-place sort, string comparator, stale search
-   deps, debounce, race, searching state). Built + verified red/green, light+dark, 12-03.
-4. Exercise B: edit/add with React Hook Form + useMutation + invalidateQueries (timed out here
+3b. ~~0014 book catalog~~ done 12-20, 6/8 (missed debounce, Searching; both named). Wrong cause on 3 passes,
+   cache sorted in place, no isError (`exercises/0014-book-catalog/EVALUATION.md`, LR-0026 addendum).
+4. **Next: Exercise B**. He writes each fix's cause before moving on. Exercise B: edit/add with React Hook Form + useMutation + invalidateQueries (timed out here
    last time); faster-list answers: debounce, useDeferredValue, virtualization.
 5. Design system, from zero: accessibility tree, roles/names/states, focus management, keyboard
    patterns (APG); then a timed build of one composable accessible component (compound
