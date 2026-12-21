@@ -86,7 +86,7 @@ export function BookCatalog() {
   const [sort, setSort] = useState<SortKey>("title");
   const [onlyAvailable, setOnlyAvailable] = useState(false);
 
-  const { data, isFetching, isError, error } = useQuery({
+  const { data, isFetching, isError, error, isLoading } = useQuery({
     queryKey: ["books", { genre, query }],
     queryFn: ({ signal }) => fetchBooks({ genre, q: query }, signal),
     placeholderData: keepPreviousData,
@@ -124,7 +124,6 @@ export function BookCatalog() {
 
   return (
     <section>
-      {isError && <p>Something happenend! Please try again. {error.message}</p>}
       <div className="controls">
         <input
           type="search"
@@ -163,6 +162,7 @@ export function BookCatalog() {
           Available only
         </label>
       </div>
+      {isLoading && <p>Loading…</p>}
       {isError ? (
         <p>Something happened! Please try again. {error.message}</p>
       ) : (
