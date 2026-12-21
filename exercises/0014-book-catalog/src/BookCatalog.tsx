@@ -102,7 +102,7 @@ export function BookCatalog() {
       return [...res].sort((a, b) => a.title.localeCompare(b.title));
     }
 
-    return res.sort((a, b) => a.year - b.year);
+    return [...res].sort((a, b) => a.year - b.year);
   }, [data, sort, onlyAvailable]);
 
   const Results = () => (
@@ -163,8 +163,11 @@ export function BookCatalog() {
           Available only
         </label>
       </div>
-
-      <Results />
+      {isError ? (
+        <p>Something happened! Please try again. {error.message}</p>
+      ) : (
+        <Results />
+      )}
     </section>
   );
 }

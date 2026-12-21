@@ -1,6 +1,6 @@
 # State
 
-_Updated 2026-12-20. Plan re-set 2026-09-24 ([LR-0012](learning-records/0012-reweight-to-what-screens-grade.md));
+_Updated 2026-12-20 (end of session). Plan re-set 2026-09-24 ([LR-0012](learning-records/0012-reweight-to-what-screens-grade.md));
 decisions in `MISSION.md` and `career/CAREER.md`. Scores and closed items: `HISTORY.md`._
 
 ## Now: NinjaOne UI Architecture role (new target 12-15), top priority
@@ -14,7 +14,7 @@ can be Canadian. Friend referred him.** **12-18: recruiter (Traci Martin, Princi
 invited him to a Zoom screen, cameras on, no blurred/virtual background; he sent availability, date TBD.**
 Last time the recruiter screen had tech basics (virtual DOM, rebase, == vs ===). **Screen prep, done 12-18 (re-run main+why-here out loud before the call):** rebase cold, why-change v3, why-NinjaOne line, comp (ask hire type + currency FIRST; then "upper part of
 the posted range"; CAD 185k is only ~bottom of their USD band, don't anchor on it; floor CAD 180k; 12-18 he
-assumed contract, led with 401k/insurance costs; argue experience, cost math only if contractor), Director line (12-18 cold: honest, no defensiveness; fix: say "officially Director of Software Automation" first), questions for her (his cut 12-18): hire type (EOR/contractor), team size, what the manager wants most in this hire. Team scope + hours -> hiring manager. **Paid in USD (he confirmed 12-18).** Product question: he picks one hook from `career/private/2026-12-18-ninjaone-research.md` (Katana AI/MCP strongest), I check it. **Next session: Exercise B (item 4).** Not known: hire type (contractor/EOR). Pay is USD.
+assumed contract, led with 401k/insurance costs; argue experience, cost math only if contractor), Director line (12-18 cold: honest, no defensiveness; fix: say "officially Director of Software Automation" first), questions for her (his cut 12-18): hire type (EOR/contractor), team size, what the manager wants most in this hire. Team scope + hours -> hiring manager. **Paid in USD (he confirmed 12-18).** Product question: he picks one hook from `career/private/2026-12-18-ninjaone-research.md` (Katana AI/MCP strongest), I check it. **Next session: opener, then run 0015 (item 4).** Not known: hire type (contractor/EOR). Pay is USD.
 First loop (Dec 2025, failed at VP): `career/private/2025-12-ninjaone-first-loop.md`. Stories:
 `career/private/2026-12-02-ninjaone-stories.md`. Resume v1.07 (written for Platform, **sent as is for this role 12-16**; don't resend, cover the gaps out loud): `career/private/[2026v1.07] - NinjaOne - DEV.md`.
 
@@ -36,8 +36,10 @@ First loop (Dec 2025, failed at VP): `career/private/2025-12-ninjaone-first-loop
   sentences: scale ("thousands", never a number, his call) + friend's word on the team.
 
 **Prep plan, in loop order** (recruiter -> manager live code -> 2 devs debug -> VP). One per session.
-Done (detail in `HISTORY.md`, "2026-12-20"): items 2, 3 (0013), 3b (0014, 6/8). Items 5, 6, 8 are core for UI Architecture.
-4. **Next: Exercise B = `exercises/0015-parts-inventory`** (built + verified red/green 12-20; 8 reqs: edit chain, RHF defaults, 422, double-save, add form, 409->setError, deferred+memo lag, virtualization). He writes each fix's cause before moving on. Order by cost (cheapest first), cleanup after the clock. Exercise B: edit/add with React Hook Form + useMutation + invalidateQueries (timed out here
+Done (detail in `HISTORY.md`, "2026-12-20"): items 2, 3 (0013), 3b (0014, 6/8).
+0014 post-timer: 8/8 in browser; left: duplicate error line, no first-load Loading (closed). Open question to
+him: why did the list empty on each new term before keepPreviousData? (new key = new entry, no data yet) Items 5, 6, 8 are core for UI Architecture.
+4. **Next: Exercise B = `exercises/0015-parts-inventory`**, not started (built + verified red/green 12-20, hot reload on; 8 reqs: edit chain, RHF defaults, 422, double-save, add form, 409->setError, deferred+memo lag, virtualization). He writes each fix's cause before moving on. Order by cost (cheapest first), cleanup after the clock. Exercise B: edit/add with React Hook Form + useMutation + invalidateQueries (timed out here
    last time); faster-list answers: debounce, useDeferredValue, virtualization.
 5. Design system, from zero: accessibility tree, roles/names/states, focus management, keyboard
    patterns (APG); then a timed build of one composable accessible component (compound

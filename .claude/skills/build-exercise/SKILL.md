@@ -18,7 +18,9 @@ description: Build a timed exercise in exercises/. Use when STATE.md's next item
      generated code, and narrated decisions, never on whether the prompting worked.
 3. **Write the requirements** (rules below). Done when every requirement has a **Done when**
    he can check on screen or in a log.
-4. **Scaffold** `exercises/NNNN-slug/`, reusing the previous exercise's Vite setup. Include a
+4. **Scaffold** `exercises/NNNN-slug/`, reusing the previous exercise's Vite setup. `vite.config.ts` must
+   set `server: { watch: { usePolling: true, interval: 300 } }`: file events don't reach Vite on his
+   machine, so without polling there is no hot reload (his ask, 2026-12-20; 0015 is the template). Include a
    log panel whenever there is async behaviour.
 5. **Prove the scaffold.** Run `npm install && npm run build`. Check every done-condition goes
    **red** on the scaffold and **green** on a reference solution you write and then delete.
