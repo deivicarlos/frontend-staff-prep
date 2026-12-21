@@ -11,7 +11,9 @@ description: Grade an exercise he has finished. Use when he says he is done with
    claim to check, not a result (LR-0011).
 2. **Score each requirement 1 or 0** against its done-condition, checking what the code does,
    not what it looks like. Run every done-condition yourself in a real browser before scoring (his rule, 2026-12-20): headless
-   Playwright from the scratchpad against his running dev server; reading the code is not enough. Done when every requirement
+   Playwright from the scratchpad against his running dev server; reading the code is not enough.
+   Saved graders: `graders/<exercise>.mjs` (needs `playwright` installed beside it; run against
+   `npx vite --port 5181`, restarting vite after file swaps because its watcher misses changes here). Done when every requirement
    has a score and a one-line cause. Score the mechanism, never exact wording or markup: "PASS"
    for "Palindrome" or a `<table>` for a `<ul>` is not a miss (his rule, 2026-10-22). The brief's
    exact output tells him what to build; it isn't what gets graded.
