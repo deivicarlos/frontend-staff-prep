@@ -1,6 +1,7 @@
 # 0014 book catalog: evaluation (2026-12-20)
 
-60 min, no AI. Graded from the diff (no paste-back); each done-condition traced through the code.
+60 min, no AI. Graded from the diff, then **every done-condition re-run in headless Chromium** (Playwright),
+per his ask 12-20. Browser results matched the code read on all 8.
 `tsc -b`: only 6 unused-variable errors (dead `useEffect`, `byKey`, `searchResults`, `rows`). Vite runs anyway.
 
 ## Score: 6/8, both misses named
@@ -12,15 +13,15 @@
 | 3 sort reacts | 1 | `useMemo` over `[data, sort, onlyAvailable]`, no effect/state | "sorted cached results" |
 | 4 numeric sort | 1 | `a.year - b.year` | same line as 3 |
 | 5 genre | 1 | `["books", { genre, q }]` | right |
-| 6 debounce | 0 | none | named, right fix |
+| 6 debounce | 0 | browser: 7 requests for `tolkien` (6 aborted) | named, right fix |
 | 7 race | 1 | one entry per term, so `d` can't overwrite `dune` | "abort signal": hygiene, not the cause |
-| 8 Searching | 0 | `isPending` shows *Loading…* plus "0 books" on every new term | named, no fix |
+| 8 Searching | 0 | browser at +1s after `d`: *Loading…*, "0 books", "No books match.", 0 rows | named, no fix |
 
 ## Placement and hygiene
 
 - **`res.sort()` mutates the TanStack cache array** (`res` is `data` when *Available only* is off).
   He did `[...results].sort` in 0013 drill 3, 12-09; it didn't come back under a clock.
-- **No `isError` branch.** An error now reads as "0 books / No books match", which is the same
+- **No `isError` branch** (browser: outage on, genre Fantasy, log `500`, screen "0 books / No books match."). An error now reads as "0 books / No books match", which is the same
   symptom-hider as the original, one step on.
 - `Results` declared inside the render: a new component type on every render, so the list remounts.
 - 8 was the cheapest item (`placeholderData: keepPreviousData` + `isFetching`), and he wrote that exact
