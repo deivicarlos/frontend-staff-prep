@@ -26,7 +26,7 @@ First loop (Dec 2025, failed at VP): `career/private/2025-12-ninjaone-first-loop
   memo component still re-render (0; 12-20 my question was mis-scoped, withdrawn; re-ask NEUTRAL: "when does
   a React.memo component still re-render?", want both halves); key change = remount (1, 12-20; say cleanup then setup). NEW 12-15 (LR-0026):
   re-render vs mount: does reading stale `data` fetch? (no); why `q=d` aborted (observer left the key); same entry
-  (exact hash) vs filter match (prefix/subset). Dropped 12-15: index-key (2). Never list answers next to topics.
+  (exact hash) vs filter match (prefix/subset). Dropped 12-15: index-key (2). Add 12-20: why the list empties on a new key without keepPreviousData (0). Never list answers next to topics.
 - His "why change" answer out loud, cold. 12-15 v3, his words, in `career/private/2026-12-03-reasons-for-change.md`
   (bottom). Check: 7+ yrs at VEERUM, proud of what I built -> role changed (stand-ups, releases, day-to-day
   management) -> away from hands-on, stopped learning -> building is where I'm most impactful, want hands-on
@@ -37,8 +37,8 @@ First loop (Dec 2025, failed at VP): `career/private/2025-12-ninjaone-first-loop
 
 **Prep plan, in loop order** (recruiter -> manager live code -> 2 devs debug -> VP). One per session.
 Done (detail in `HISTORY.md`, "2026-12-20"): items 2, 3 (0013), 3b (0014, 6/8).
-0014 post-timer: everything fixed, 8/8 in browser, tsc clean (closed 12-20). Open question to
-him: why did the list empty on each new term before keepPreviousData? (new key = new entry, no data yet) Items 5, 6, 8 are core for UI Architecture.
+0014 post-timer: everything fixed, 8/8 in browser, tsc clean (closed 12-20). 12-20 he answered the
+keepPreviousData question: "refetch clears data" (wrong: new key = new empty entry; LR-0026). Add to cold retest. Items 5, 6, 8 are core for UI Architecture.
 4. **Next: Exercise B = `exercises/0015-parts-inventory`**, not started (built + verified red/green 12-20, hot reload on; 8 reqs: edit chain, RHF defaults, 422, double-save, add form, 409->setError, deferred+memo lag, virtualization). He writes each fix's cause before moving on. Order by cost (cheapest first), cleanup after the clock. Exercise B: edit/add with React Hook Form + useMutation + invalidateQueries (timed out here
    last time); faster-list answers: debounce, useDeferredValue, virtualization.
 5. Design system, from zero: accessibility tree, roles/names/states, focus management, keyboard

@@ -35,3 +35,5 @@ credited to the abort signal (real cause: one cache entry per key); "sorted cach
 fix for 3/4 when it is the cache-mutation bug. Two 0013 techniques not retrieved under the clock:
 `[...arr].sort` (drill 3) and `keepPreviousData` + `isFetching` (drill 4). Next: in Exercise B, make
 him write the cause of each fix before moving on, and check it against the log.
+
+12-20 keepPreviousData: "on every refetch the data was cleared". Same gap: no per-key entry/observer model.
