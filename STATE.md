@@ -42,7 +42,7 @@ Re-weighted 12-15 for UI Architecture: items 5, 6, 8 are now core, not talk-leve
 3. ~~0013 query drills~~ done 12-15, 6/6 code, mechanism gap -> LR-0026 (`exercises/0013-query-drills/EVALUATION.md`).
 3b. ~~0014 book catalog~~ done 12-20, 6/8 (missed debounce, Searching; both named). Wrong cause on 3 passes,
    cache sorted in place, no isError (`exercises/0014-book-catalog/EVALUATION.md`, LR-0026 addendum).
-4. **Next: Exercise B**. He writes each fix's cause before moving on. Exercise B: edit/add with React Hook Form + useMutation + invalidateQueries (timed out here
+4. **Next: Exercise B**. He writes each fix's cause before moving on. Order by cost (cheapest first), cleanup after the clock. Exercise B: edit/add with React Hook Form + useMutation + invalidateQueries (timed out here
    last time); faster-list answers: debounce, useDeferredValue, virtualization.
 5. Design system, from zero: accessibility tree, roles/names/states, focus management, keyboard
    patterns (APG); then a timed build of one composable accessible component (compound

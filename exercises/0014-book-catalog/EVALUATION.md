@@ -27,6 +27,8 @@ per his ask 12-20. Browser results matched the code read on all 8.
 - 8 was the cheapest item (`placeholderData: keepPreviousData` + `isFetching`), and he wrote that exact
   code in 0013 drill 4.
 - Time went to removing dead code, which no done-condition needed.
+- Clock (his account): skipped 6 on purpose (knew it was debounce, named it), did 7, clock ran out. Never
+  reached 8. Lesson: order by cost, so the 2-line item goes before the race; cleanup goes after the clock.
 
 ## Finding
 
