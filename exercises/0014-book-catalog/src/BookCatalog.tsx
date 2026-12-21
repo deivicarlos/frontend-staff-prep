@@ -72,14 +72,11 @@
 // previous rows stay on screen (no *Loading…*, no empty list) and the text `Searching…` sits next
 // to the search box. When the results arrive, `Searching…` is gone.
 
-import { useEffect, useMemo, useState } from "react";
-import { useQuery } from "@tanstack/react-query";
+import { useMemo, useState } from "react";
+import { keepPreviousData, useQuery } from "@tanstack/react-query";
 import { fetchBooks, GENRES, type Book, type GenreFilter } from "./api";
 
 type SortKey = "title" | "year";
-
-const byKey = (key: SortKey) => (a: Book, b: Book) =>
-  String(a[key]).localeCompare(String(b[key]));
 
 export function BookCatalog() {
   const [genre, setGenre] = useState<GenreFilter>("all");
@@ -90,29 +87,8 @@ export function BookCatalog() {
   const { data, isPending } = useQuery({
     queryKey: ["books", { genre, q }],
     queryFn: ({ signal }) => fetchBooks({ genre, q }, signal),
+    placeholderData: keepPreviousData,
   });
-
-  // Search was added before the team moved to TanStack Query.
-  const [searchResults, setSearchResults] = useState<Book[] | null>(null);
-  // useEffect(() => {
-  //   if (q === "") {
-  //     setSearchResults(null);
-  //     return;
-  //   }
-  //   fetchBooks({ genre, q }).then(setSearchResults);
-  //   // eslint-disable-next-line react-hooks/exhaustive-deps
-  // }, [q]);
-
-  // The rows on screen.
-  const [rows, setRows] = useState<Book[]>([]);
-  // useEffect(() => {
-  //   const source = searchResults ?? data ?? [];
-  //   const filtered = onlyAvailable
-  //     ? source.filter((b) => b.available > 0)
-  //     : source;
-  //   setRows(filtered.sort(byKey(sort)));
-  //   // eslint-disable-next-line react-hooks/exhaustive-deps
-  // }, [data, searchResults, onlyAvailable]);
 
   const filteredResults = useMemo(() => {
     let res: Book[] = data || [];

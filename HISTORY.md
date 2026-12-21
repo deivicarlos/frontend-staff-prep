@@ -437,3 +437,16 @@ Each answer partial or with a factual error; every teach-back fixed it.
    why canvas), TTI refactor (what changed), AI Playwright skill, 360° viewer (krpano hotspots,
    `spheretoscreen` or own math), shadcn library (design-system angle now), advanced search, his
    Node/Express endpoint work. Can't explain in 2 min -> reword.
+
+## 2026-12-20: moved from STATE (prep plan, done items)
+
+Done: 2 reasons for change (FINAL v1 12-03). 2b Platform brief is moot (role discarded 12-15).
+Re-weighted 12-15 for UI Architecture: items 5, 6, 8 are now core, not talk-level. Drill notes 1-4 in `HISTORY.md`, "2026-12-09".
+3. ~~0013 query drills~~ done 12-15, 6/6 code, mechanism gap -> LR-0026 (`exercises/0013-query-drills/EVALUATION.md`).
+3b. ~~0014 book catalog~~ done 12-20, 6/8 (missed debounce, Searching; both named). Wrong cause on 3 passes,
+   cache sorted in place, no isError (`exercises/0014-book-catalog/EVALUATION.md`, LR-0026 addendum).
+
+Why-change cold runs, moved 12-20: 12-18 cold: main answer passed (no banned
+  phrases) but no concrete "what changed"; why-here rambled ~half the answer, said "thousands", "Ninja",
+  "keep learning" 3x. Target why-here: scale + friend's word on the team. His call 12-18: says "thousands", never a number (don't re-raise).
+  12-20: main passed with concrete change (stand-ups, releases); why-here still ~half, "keep" x5. Gave him a 2-sentence why-here.
