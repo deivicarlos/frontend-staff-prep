@@ -19,8 +19,8 @@ Resume v1.07 sent 12-16; don't resend.
 Year, likely first technical round of either loop. Everything (role, format, comp) in
 `career/private/2026-12-24-atlassian-secoda.md`. 45 min: 20 min multi-part coding (state mgmt, right data
 structure, no AI) + 15 min system design. Comp: base 144.9k–189k, hire "near baseline"; his current is
-165k + ~8–10k bonus. RSU unknown. **Open: he emails recruiter for level, base target, RSU grant + vesting,
-bonus %, then compare year-1 total vs ~175k today.**
+165k + ~8–10k bonus. RSU unknown. RSU/bonus details only come at offer
+stage (recruiter has none, 12-24): compare year-1 total vs ~175k today then. No action until offer.
 
 ## Holiday prep, priority order (agreed 12-24; stop anywhere)
 Atlassian coding = NinjaOne manager live-code skill, so coding reps serve both. Design is 1/3 of the
