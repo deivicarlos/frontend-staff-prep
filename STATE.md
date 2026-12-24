@@ -1,63 +1,57 @@
 # State
 
-_Updated 2026-12-20 (end of session). Plan re-set 2026-09-24 ([LR-0012](learning-records/0012-reweight-to-what-screens-grade.md));
+_Updated 2026-12-24 (end of session). Plan re-set 2026-09-24 ([LR-0012](learning-records/0012-reweight-to-what-screens-grade.md));
 decisions in `MISSION.md` and `career/CAREER.md`. Scores and closed items: `HISTORY.md`._
 
-## Now: NinjaOne UI Architecture role (new target 12-15), top priority
+## Now: two loops, both resume after New Year
 
-**12-15: Platform & Asset Mgmt discarded** (manager wants US-based). **New: Senior UI Software
-Engineer, UI Architecture team** (posted 12-15): cross-cutting design system, perf, a11y, i18n,
-web app framework, and shaping the team's AI-tool use (repo context/rules, tests, review). Listing:
-`career/private/2026-12-15-ninjaone-ui-architecture-listing.md`. Same US-only + no-sponsorship
-wording as the dropped role, but **12-16: friend reached the manager: 2 openings, one US-based, one
-can be Canadian. Friend referred him.** **12-18: recruiter (Traci Martin, Principal Technical Recruiter)
-invited him to a Zoom screen, cameras on, no blurred/virtual background; he sent availability, date TBD.**
-Last time the recruiter screen had tech basics (virtual DOM, rebase, == vs ===). **Screen prep, done 12-18 (re-run main+why-here out loud before the call):** rebase cold, why-change v3, why-NinjaOne line, comp (ask hire type + currency FIRST; then "upper part of
-the posted range"; CAD 185k is only ~bottom of their USD band, don't anchor on it; floor CAD 180k; 12-18 he
-assumed contract, led with 401k/insurance costs; argue experience, cost math only if contractor), Director line (12-18 cold: honest, no defensiveness; fix: say "officially Director of Software Automation" first), questions for her (his cut 12-18): hire type (EOR/contractor), team size, what the manager wants most in this hire. Team scope + hours -> hiring manager. **Paid in USD (he confirmed 12-18).** Product question: he picks one hook from `career/private/2026-12-18-ninjaone-research.md` (Katana AI/MCP strongest), I check it. **Next session: opener, then run 0015 (item 4).** Not known: hire type (contractor/EOR). Pay is USD.
-First loop (Dec 2025, failed at VP): `career/private/2025-12-ninjaone-first-loop.md`. Stories:
-`career/private/2026-12-02-ninjaone-stories.md`. Resume v1.07 (written for Platform, **sent as is for this role 12-16**; don't resend, cover the gaps out loud): `career/private/[2026v1.07] - NinjaOne - DEV.md`.
+**NinjaOne (priority: friend inside, better pay).** Senior UI Software Engineer, UI Architecture
+(listing `career/private/2026-12-15-ninjaone-ui-architecture-listing.md`). Friend referred him; 1 of 2
+openings can be Canadian. Recruiter (Traci Martin) out for holidays: screen after New Year, date TBD.
+Screen prep done 12-18 (detail `HISTORY.md` "2026-12-20" + `career/private/2026-12-18-ninjaone-research.md`):
+comp = ask hire type + currency first, "upper part of posted range", floor CAD 180k, paid USD; Director
+line = "officially Director of Software Automation" first. Product hook: he picks one (Katana AI/MCP), I check.
+Loop: recruiter -> manager live code -> 2 devs debug -> VP. First loop (failed at VP):
+`career/private/2025-12-ninjaone-first-loop.md`. Stories `career/private/2026-12-02-ninjaone-stories.md`.
+Resume v1.07 sent 12-16; don't resend.
 
-**Every session opens with (his ask, 12-03), ~8 min, before new material:**
-- Cold retest, 5 min, from the misses list; ONE question per turn, scoped exactly (his ask 12-09:
-  the memo question said "parent render", then I graded context/own-state as misses). Drop an item
-  after 2 clean cold passes on different days. List (passes): rebase at recruiter depth (his call 12-18: screen won't go deep): replay on top of main, new hashes, linear, main untouched, only on your own branch (1, 12-18; pull-duplicates mechanism explained 12-18, out of scope); staleTime vs gcTime
-  (1, 12-15 scenario clean; definitions wrong again 12-20: gcTime missing "only once inactive"); when does a
-  memo component still re-render (0; 12-20 my question was mis-scoped, withdrawn; re-ask NEUTRAL: "when does
-  a React.memo component still re-render?", want both halves); key change = remount (1, 12-20; say cleanup then setup). NEW 12-15 (LR-0026):
-  re-render vs mount: does reading stale `data` fetch? (no); why `q=d` aborted (observer left the key); same entry
-  (exact hash) vs filter match (prefix/subset). Dropped 12-15: index-key (2). Add 12-20: why the list empties on a new key without keepPreviousData (0). Never list answers next to topics.
-- His "why change" answer out loud, cold. 12-15 v3, his words, in `career/private/2026-12-03-reasons-for-change.md`
-  (bottom). Check: 7+ yrs at VEERUM, proud of what I built -> role changed (stand-ups, releases, day-to-day
-  management) -> away from hands-on, stopped learning -> building is where I'm most impactful, want hands-on
-  -> one why-here line. Must NOT say: "new challenges/opportunities", "nothing exciting to work on",
-  "stopped being challenged" (flight-risk signals). "Choice, knowing the cost" only if asked about leading.
-  12-20: main passed, concrete change named; why-here still ~half the answer, "keep" x5. Target why-here, 2
-  sentences: scale ("thousands", never a number, his call) + friend's word on the team.
+**Atlassian, Secoda team (backup).** Senior Frontend SWE. Recruiter screen done; tech screen after New
+Year, likely first technical round of either loop. Everything (role, format, comp) in
+`career/private/2026-12-24-atlassian-secoda.md`. 45 min: 20 min multi-part coding (state mgmt, right data
+structure, no AI) + 15 min system design. Comp: base 144.9k–189k, hire "near baseline"; his current is
+165k + ~8–10k bonus. RSU unknown. **Open: he emails recruiter for level, base target, RSU grant + vesting,
+bonus %, then compare year-1 total vs ~175k today.**
 
-**Prep plan, in loop order** (recruiter -> manager live code -> 2 devs debug -> VP). One per session.
-Done (detail in `HISTORY.md`, "2026-12-20"): items 2, 3 (0013), 3b (0014, 6/8).
-0014 post-timer: everything fixed, 8/8 in browser, tsc clean (closed 12-20). 12-20 he answered the
-keepPreviousData question: "refetch clears data" (wrong: new key = new empty entry; LR-0026). Add to cold retest. Items 5, 6, 8 are core for UI Architecture.
-4. **Next: Exercise B = `exercises/0015-parts-inventory`**, not started (built + verified red/green 12-20, hot reload on; 8 reqs: edit chain, RHF defaults, 422, double-save, add form, 409->setError, deferred+memo lag, virtualization). He writes each fix's cause before moving on. Order by cost (cheapest first), cleanup after the clock. Exercise B: edit/add with React Hook Form + useMutation + invalidateQueries (timed out here
-   last time); faster-list answers: debounce, useDeferredValue, virtualization.
-5. Design system, from zero: accessibility tree, roles/names/states, focus management, keyboard
-   patterns (APG); then a timed build of one composable accessible component (compound
-   components or slots, controlled/uncontrolled, forwarded props/ref), a Storybook story and an
-   RTL test by role. His Storybook is ~3 yrs old: claim only that.
-6. i18n + responsive, **core for this role** (works with a localization team): Intl (dates, numbers, plurals), string extraction, text
-   expansion and RTL, logical CSS properties, container vs media queries.
-7. VP round: 5 stories out loud with results, Director line, Claude Code answer. "Lead
-   cross-team initiatives" is in the listing: have one story for it.
-7b. Own-work deep dive (project list in `HISTORY.md`, "2026-12-15"). Can't explain in 2 min -> reword.
-8. AI-assisted exercise with CLAUDE.md + a hook (so he has used hooks). **Core: listing asks him to
-   shape team AI use (shared repo rules, tests, review).** Also front-end perf (load, CWV, profiling).
-9. Refreshers: Playwright POM, testing philosophy (what to test, by role, not implementation).
-10. Java backend: dropped (not in this listing).
-Homework: Snyk details from his PR history (library, delay, who decided).
+## Holiday prep, priority order (agreed 12-24; stop anywhere)
+Atlassian coding = NinjaOne manager live-code skill, so coding reps serve both. Design is 1/3 of the
+Atlassian screen and untouched since October.
+- P0 setup (10 min): IDE with AI off, Vite React-TS template, CodePair link tested.
+- **P1 NEXT: coding drill 1, calibration.** 20 min, 3 parts, Secoda-like data, requirements change at
+  parts 2 and 3; extend, don't rewrite; narrate. Measure: clarifying Qs first, Map/Set vs scans (LR-0020),
+  state shape, reaching part 3. Build via `build-exercise`.
+- P2 RADIO lesson 5 (built, unworked) from zero + 15-min design drill: catalog search/autocomplete
+  (assumptions, API shape, caching with a reason, pagination, one failure mode unprompted).
+- P3 coding drill 2, aimed at P1's weakest spot (default: tree/lineage, recursion + Map index, reducer/normalized state).
+- P4 design drill 2: streaming AI chat (timeouts, abort, retry, partial stream, cleanup).
+- P5 full 45-min mock, Atlassian timing.
+- P6 `exercises/0015-parts-inventory` (built + verified 12-20, not started; NinjaOne manager round).
+- P7 NinjaOne: 5 design system/a11y from zero, 6 i18n + responsive, 8 AI-assisted exercise with
+  CLAUDE.md + hook, plus front-end perf; then VP stories (5 + "lead cross-team initiatives"), own-work deep
+  dive, Playwright/testing refreshers. If NinjaOne books a technical round first, P6/P7 jump ahead of P4/P5.
+Homework: Snyk details from his PR history.
 
-Parked until NinjaOne is done (`HISTORY.md`, "Parked 2026-12-02"): security track S1–S8 (table
-there), S2+S3 retest, GR warm-ups, 0012, weekly rhythm, system design, old queue, open items.
+**Opener, every session (~5 min):** ONE cold-retest item per turn, scoped exactly; drop after 2 clean
+passes on different days. Why-change out loud only on days before a call (v3 in
+`career/private/2026-12-03-reasons-for-change.md`, bottom; must NOT say "new challenges", "nothing
+exciting", "stopped being challenged"; why-here: 2 sentences, scale "thousands" + friend's word). Add an
+Atlassian why-here line + one end-to-end "lean team, idea to shipped" story.
+Retest list (passes): rebase at recruiter depth (1); staleTime vs gcTime (1; **asked 12-24, unanswered:
+ask first next session**); when does a React.memo component still re-render, neutral, both halves (0);
+key change = remount, cleanup then setup (1); re-render vs mount: does reading stale `data` fetch (0);
+why `q=d` aborted (0); same entry vs filter match (0); why list empties on new key without keepPreviousData (0).
+Never list answers next to topics.
+
+Parked (`HISTORY.md`, "Parked 2026-12-02"): security track S1–S8, GR warm-ups, 0012, weekly rhythm. Java dropped.
 
 ## How to work with him now
 

@@ -450,3 +450,6 @@ Why-change cold runs, moved 12-20: 12-18 cold: main answer passed (no banned
   phrases) but no concrete "what changed"; why-here rambled ~half the answer, said "thousands", "Ninja",
   "keep learning" 3x. Target why-here: scale + friend's word on the team. His call 12-18: says "thousands", never a number (don't re-raise).
   12-20: main passed with concrete change (stand-ups, releases); why-here still ~half, "keep" x5. Gave him a 2-sentence why-here.
+
+## 2026-12-24
+NinjaOne recruiter out for holidays (screen after New Year). Atlassian Secoda added as backup loop (notes in career/private, gitignored). Prep re-ordered by priority (STATE). Cold retest staleTime/gcTime asked, not answered.
