@@ -26,8 +26,9 @@ stage (recruiter has none, 12-24): compare year-1 total vs ~175k today then. No 
 Atlassian coding = NinjaOne manager live-code skill, so coding reps serve both. Design is 1/3 of the
 Atlassian screen and untouched since October.
 - P0 setup (10 min): IDE with AI off, Vite React-TS template, CodePair link tested.
-- **P1 NEXT: finish `exercises/0016-catalog-picker`, part 3 only** (paused 12-31). Clock on, ~6 min, solo; he
-  hasn't opened `PART-3.md` (don't describe it in chat). First: 1-char fix, row needs a space before `· tags`.
+- **P1 NEXT: finish `exercises/0016-catalog-picker`, part 3 only** (paused 12-31). 1a, 1b, 2a, 2b green in
+  browser. Resume: `npm run dev` there, read `PART-3.md` clock off, then ~6 min coding, solo, he runs "Done when"
+  before calling. Ask if he already opened `PART-3.md` (unconfirmed); don't describe it unless he asks.
   Then `grade-exercise` + a learning record. Parts 1–2 pass **with help, clock not measured**: 1b unaided;
   owner lookup was `find` in a loop, offered a Set, taught Map; asked which way to key the tags Map; count-into-Map
   took 3 reviews (shadowed `tag`); mutated the inner Set; `a - b` sort on strings. Called for checks

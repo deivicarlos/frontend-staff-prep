@@ -173,7 +173,7 @@ export default function App() {
               checked={selectedTables.has(id)}
               onChange={() => handleOnTick(id)}
             />
-            {`${name} · ${database} · ${ownerName}${tags && `· ${tags}`}`}
+            {`${name} · ${database} · ${ownerName}${tags && ` · ${tags}`}`}
           </div>
         ))}
       </div>
