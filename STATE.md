@@ -1,6 +1,6 @@
 # State
 
-_Updated 2026-12-30. Plan re-set 2026-09-24 ([LR-0012](learning-records/0012-reweight-to-what-screens-grade.md));
+_Updated 2026-12-31. Plan re-set 2026-09-24 ([LR-0012](learning-records/0012-reweight-to-what-screens-grade.md));
 decisions in `MISSION.md` and `career/CAREER.md`. Scores and closed items: `HISTORY.md`._
 
 ## Now: two loops, both resume after New Year
@@ -26,10 +26,12 @@ stage (recruiter has none, 12-24): compare year-1 total vs ~175k today then. No 
 Atlassian coding = NinjaOne manager live-code skill, so coding reps serve both. Design is 1/3 of the
 Atlassian screen and untouched since October.
 - P0 setup (10 min): IDE with AI off, Vite React-TS template, CodePair link tested.
-- **P1 NEXT: `exercises/0016-catalog-picker`** (built + verified 12-30, not started). 20 min, 3 parts,
-  no AI; he starts at `START-HERE.md` and must not see parts 2–3 early (don't describe them in chat).
-  Measures: clarifying Qs first, Map/Set vs scans (LR-0020), state shape, reaching part 3. Then
-  `grade-exercise`.
+- **P1 NEXT: finish `exercises/0016-catalog-picker`, part 3 only** (paused 12-31). Clock on, ~6 min, solo; he
+  hasn't opened `PART-3.md` (don't describe it in chat). First: 1-char fix, row needs a space before `· tags`.
+  Then `grade-exercise` + a learning record. Parts 1–2 pass **with help, clock not measured**: 1b unaided;
+  owner lookup was `find` in a loop, offered a Set, taught Map; asked which way to key the tags Map; count-into-Map
+  took 3 reviews (shadowed `tag`); mutated the inner Set; `a - b` sort on strings. Called for checks
+  without running "Done when" himself. Good: spotted alone that imports are stable, so not deps.
 - P2 RADIO lesson 5 (built, unworked) from zero + 15-min design drill: catalog search/autocomplete
   (assumptions, API shape, caching with a reason, pagination, one failure mode unprompted).
 - P3 coding drill 2, aimed at P1's weakest spot (default: tree/lineage, recursion + Map index, reducer/normalized state).
@@ -46,8 +48,7 @@ passes on different days. Why-change out loud only on days before a call (v3 in
 `career/private/2026-12-03-reasons-for-change.md`, bottom; must NOT say "new challenges", "nothing
 exciting", "stopped being challenged"; why-here: 2 sentences, scale "thousands" + friend's word). Add an
 Atlassian why-here line + one end-to-end "lean team, idea to shipped" story.
-Retest list (passes): rebase at recruiter depth (1); staleTime vs gcTime (1; 12-30 not clean: said staleTime = time
-"considered stale", omitted that gcTime starts at last unmount; scenario right after correction); when does a React.memo component still re-render, neutral, both halves (0);
+Retest list (passes): rebase at recruiter depth (1); staleTime vs gcTime (1; 12-30 not clean: omitted that gcTime starts at last unmount); when does a React.memo component still re-render, neutral, both halves (0);
 key change = remount, cleanup then setup (1); re-render vs mount: does reading stale `data` fetch (0);
 why `q=d` aborted (0); same entry vs filter match (0); why list empties on new key without keepPreviousData (0).
 Never list answers next to topics.
